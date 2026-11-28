@@ -1,4 +1,4 @@
-var VER = 'midicn-1.8.1-8f81fe8d08ca';
+var VER = 'midicn-1.8.3-8f81fe8d08ca';
 var PRECACHE = ["/", "/404.html", "/assets/ui/base.5c5114daea61.css", "/assets/ui/runtime.8b77506dbcb6.js"];
 /* midicn shared offline worker. Generated constants are prepended by install_core. */
 var PAGE_CACHE = VER + '-pages';
