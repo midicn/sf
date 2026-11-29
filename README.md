@@ -1,6 +1,6 @@
 # midicn · sf
 
-Frozen public site source, batch `content-deepen-crosssite-20261129`, private core `1.8.3`.
+Frozen public site source, batch `ux-polish-crosssite-20261129`, private core `1.8.3`.
 
 HTML and UI are built locally from the private core. This repository contains
 runtime files plus a small standard-library byte assembler. CI validates every
