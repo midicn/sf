@@ -1,6 +1,6 @@
 # midicn · sf
 
-Frozen public site source, batch `audit-fix-crosssite-20261130`, private core `1.8.3`.
+Frozen public site source, batch `content-mastery-release-20261201`, private core `1.8.3`.
 
 HTML and UI are built locally from the private core. This repository contains
 runtime files plus a small standard-library byte assembler. CI validates every
