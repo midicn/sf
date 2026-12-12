@@ -8,6 +8,9 @@ from pathlib import Path,PurePosixPath
 import shutil
 import stat
 import tempfile
+import time
+from http.client import HTTPException
+from urllib.error import URLError
 from urllib.request import Request,urlopen
 from urllib.parse import urlsplit
 import zipfile
@@ -46,12 +49,19 @@ def download(info,dest,local=None):
     if url.scheme!='https' or url.hostname!='github.com' or '/releases/download/' not in url.path:
         raise ValueError('Unregistered release URL')
     request=Request(info['url'],headers={'User-Agent':'midicn-release-assembler'})
-    digest=hashlib.sha256();size=0
-    with urlopen(request,timeout=60) as response,dest.open('wb') as f:
-        while chunk:=response.read(1<<20):
-            size+=len(chunk)
-            if size>info['bytes']:raise ValueError('Release byte limit exceeded')
-            digest.update(chunk);f.write(chunk)
+    # 瞬时网络故障有界重试（与 github_publish_b.request 同策略）；哈希不符属确定性失败，不重试。
+    for attempt in range(4):
+        digest=hashlib.sha256();size=0
+        try:
+            with urlopen(request,timeout=60) as response,dest.open('wb') as f:
+                while chunk:=response.read(1<<20):
+                    size+=len(chunk)
+                    if size>info['bytes']:raise ValueError('Release byte limit exceeded')
+                    digest.update(chunk);f.write(chunk)
+            break
+        except (URLError,ConnectionError,TimeoutError,HTTPException):
+            if attempt==3:raise
+            time.sleep(2*(attempt+1))
     if size!=info['bytes'] or digest.hexdigest()!=info['sha256']:raise ValueError('Release hash mismatch')
     return dest
 
