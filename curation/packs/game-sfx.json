@@ -1,0 +1,572 @@
+{
+  "id": "game-sfx",
+  "title_zh": "游戏与音效向",
+  "title_en": "Game and sound effects",
+  "description": "游戏音源、音效与打击乐，用于游戏循环和短音效设计。",
+  "count": 30,
+  "generated": "2026-12-31",
+  "policy": "仅收录 F1–F3 可再分发条目；许可、来源与最终文件以来源页为准。",
+  "entries": [
+    {
+      "id": "ia-fanon-park-nintendo-64-soundfont-demos",
+      "name": "Fanon Park (2001, Nintendo 64/SEGA DreamCast) soundfont ~ Demo files",
+      "author": "PROJECT FANON PARK, Parker-Stone Interactive Studios",
+      "category": "game",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [],
+      "size_mb_hint": null,
+      "source_url": "https://archive.org/details/fanon-park-nintendo-64-soundfont-demos",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "游戏与音效向",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ia-southern-park-read-and-play-3ds-soundfont-demos",
+      "name": "Southern Park: Read & Play (2013 Nintendo 3DS rerelease) soundfonts ~ demos and resources",
+      "author": "Parker-Stone Interactive Studios",
+      "category": "game",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [
+        "zip"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://archive.org/details/southern-park-read-and-play-3ds-soundfont-demos",
+      "download_url": "https://archive.org/download/southern-park-read-and-play-3ds-soundfont-demos/SouthParkReadandPlayNintendo3DSreleaseSoundfonts resources.zip",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "游戏与音效向",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ia-spparents-an-australian-rescue-soundfont-demos",
+      "name": "Southern Park's Parents: An Australian Rescue (GCN/PS2/XBOX) Soundfont ~ demos and resources",
+      "author": "Parker-stone Interactive Studio",
+      "category": "game",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [
+        "zip"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://archive.org/details/spparents-an-australian-rescue-soundfont-demos",
+      "download_url": "https://archive.org/download/spparents-an-australian-rescue-soundfont-demos/SPParentsAnAustralianRescueSoundfont resources.zip",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "游戏与音效向",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "sfz-big-rusty-drums",
+      "name": "Big Rusty Drums",
+      "author": "Karoryfer Samples",
+      "category": "drum",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [
+        "wav"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://sfzinstruments.github.io/drums",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "游戏与音效向",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "sfz-drum_machines",
+      "name": "Frankensnare",
+      "author": "Karoryfer Samples",
+      "category": "drum",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [
+        "wav"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://sfzinstruments.github.io/drums",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "游戏与音效向",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "sfz-folk",
+      "name": "Virtuosity Drums",
+      "author": "Versilian Studios LLC",
+      "category": "game",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [],
+      "size_mb_hint": null,
+      "source_url": "https://sfzinstruments.github.io/drum_machines",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "游戏与音效向",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "sfz-gogodze-phu-vol-i",
+      "name": "Gogodze Phu Vol I",
+      "author": "Karoryfer Samples",
+      "category": "drum",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [
+        "wav"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://sfzinstruments.github.io/percussion",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "游戏与音效向",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "sfz-gogodze-phu-vol-ii",
+      "name": "Gogodze Phu Vol II",
+      "author": "Karoryfer Samples",
+      "category": "drum",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [
+        "wav"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://sfzinstruments.github.io/drums",
+      "download_url": "https://github.com/sfzinstruments/karoryfer.gogodze-phu-vol-ii/releases/download/v1.001/Karoryfer_Gogodze_Phu_vol_II.v1.001.zip",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "游戏与音效向",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "sfz-swirly-drums",
+      "name": "Swirly Drums",
+      "author": "Karoryfer Samples",
+      "category": "drum",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [
+        "wav"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://sfzinstruments.github.io/drums",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "游戏与音效向",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "sfz-unruly-drums",
+      "name": "Unruly Drums",
+      "author": "Karoryfer Samples",
+      "category": "drum",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [
+        "wav"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://sfzinstruments.github.io/drums",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "游戏与音效向",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ia-silent-animal-park-nds-soundfont-demos",
+      "name": "Silent Animal Park (Nintendo DS, Nintendo GameCube, PlayStation 2) soundfont ~ Demo files",
+      "author": "Wintersoft Game Studios",
+      "category": "game",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [],
+      "size_mb_hint": null,
+      "source_url": "https://archive.org/details/silent-animal-park-nds-soundfont-demos",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "游戏与音效向",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ia-sml-2-snes-ost-demo",
+      "name": "SML2 SNES OST Demo",
+      "author": "LadiesMan217",
+      "category": "game",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "zip"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://archive.org/details/sml-2-snes-ost-demo",
+      "download_url": "https://archive.org/download/sml-2-snes-ost-demo/SML2_SNES_OST_Demo.zip",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "游戏与音效向",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ia-sonic-the-hedgehog-sega-genesis-soundfont-dls-version",
+      "name": "Sonic The Hedgehog (Sega Genesis Soundfont) (DLS Version)",
+      "author": "",
+      "category": "game",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [],
+      "size_mb_hint": null,
+      "source_url": "https://archive.org/details/sonic-the-hedgehog-sega-genesis-soundfont-dls-version",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "游戏与音效向",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ia-the-hakitas",
+      "name": "The Hakitas",
+      "author": "",
+      "category": "drum",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [],
+      "size_mb_hint": null,
+      "source_url": "https://archive.org/details/the-hakitas",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "游戏与音效向",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ia-the-mini-deltarune-soundfont",
+      "name": "The Mini Deltarune Soundfont",
+      "author": "SonicCD_Fan",
+      "category": "game",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://archive.org/details/the-mini-deltarune-soundfont",
+      "download_url": "https://archive.org/download/the-mini-deltarune-soundfont/The Mini Deltarune Soundfont.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "游戏与音效向",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-1135",
+      "name": "F-Zero GP Legend GBA",
+      "author": "TheBlackHand28",
+      "category": "game",
+      "license": "WTFPL（等同公有领域）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/1135",
+      "download_url": "https://musical-artifacts.com/artifacts/1135/F-Zero_GP_Legend_GBA.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "游戏与音效向",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-1180",
+      "name": "Deus Ex (2000) Soundfont (Version _1)",
+      "author": "Jordan Moore",
+      "category": "game",
+      "license": "WTFPL（等同公有领域）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/1180",
+      "download_url": "https://musical-artifacts.com/artifacts/1180/Deus_Ex__2000__Soundfont__Version__1_.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "游戏与音效向",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-1337",
+      "name": "The DEFINITIVE BED LUMP Soundfont! (Undertale)",
+      "author": "ASmolBoy",
+      "category": "game",
+      "license": "WTFPL（等同公有领域）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/1337",
+      "download_url": "https://musical-artifacts.com/artifacts/1337/The_DEFINITIVE_BED_LUMP_Soundfont_.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "游戏与音效向",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-1430",
+      "name": "The Distraction Dance Soundfont",
+      "author": "FerikkusuSF2s",
+      "category": "game",
+      "license": "WTFPL（等同公有领域）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/1430",
+      "download_url": "https://musical-artifacts.com/artifacts/1430/The_Distraction_Dance_Soundfont.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "游戏与音效向",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-1558",
+      "name": "Friday Night Funkin' Voice Soundfont",
+      "author": "SkullMasked",
+      "category": "game",
+      "license": "WTFPL（等同公有领域）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/1558",
+      "download_url": "https://musical-artifacts.com/artifacts/1558/FNF.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "游戏与音效向",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-1670",
+      "name": "HL1MGM",
+      "author": "strixSF2, 迎春心情 (Yingchunsoul) for the original bank",
+      "category": "game",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/1670",
+      "download_url": "https://musical-artifacts.com/artifacts/1670/hl1mgm.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "游戏与音效向",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-1673",
+      "name": "Roblox OOF! Soundfont",
+      "author": "Anapan",
+      "category": "game",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/1673",
+      "download_url": "https://musical-artifacts.com/artifacts/1673/Roblox_Ooof.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "游戏与音效向",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-1680",
+      "name": "HL4MGM",
+      "author": "strixSF2, Yingchun Soul for the original bank which this is based on.",
+      "category": "game",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/1680",
+      "download_url": "https://musical-artifacts.com/artifacts/1680/hl4mgm.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "游戏与音效向",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-1778",
+      "name": "Retro Wave Paradise",
+      "author": "strixSF2, 迎春心情 (Yingchun Soul) for the original soundfont",
+      "category": "game",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/1778",
+      "download_url": "https://musical-artifacts.com/artifacts/1778/Retro_Wave_Paradise_2.1.1.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "游戏与音效向",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-1780",
+      "name": "Touhou Retrologue Pack 0.2",
+      "author": "DrKoupop",
+      "category": "game",
+      "license": "WTFPL（等同公有领域）",
+      "tier": "F1",
+      "formats": [
+        "sf2",
+        "zip"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/1780",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "游戏与音效向",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-1783",
+      "name": "Touhou Roland SRX EoSD Romantic Trumpet",
+      "author": "Palto, DrKoupop",
+      "category": "game",
+      "license": "WTFPL（等同公有领域）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/1783",
+      "download_url": "https://musical-artifacts.com/artifacts/1783/SRX_EoSD_Romantic_Tp.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "游戏与音效向",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-1793",
+      "name": "Super Italo DiscoFont: Director's Cut",
+      "author": "strixSF2, Yingchun Soul for the original sounds",
+      "category": "game",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/1793",
+      "download_url": "https://musical-artifacts.com/artifacts/1793/Super_Italo_DiscoFont_Director_s_Cut.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "游戏与音效向",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-2027",
+      "name": "Fabricio Soundbank",
+      "author": "legendfabricio",
+      "category": "game",
+      "license": "WTFPL（等同公有领域）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/2027",
+      "download_url": "https://musical-artifacts.com/artifacts/2027/Fabricio_Soundbank.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "游戏与音效向",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-2172",
+      "name": "Defle2151 GM",
+      "author": "Mx. K",
+      "category": "game",
+      "license": "WTFPL（等同公有领域）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/2172",
+      "download_url": "https://musical-artifacts.com/artifacts/2172/Defle2151_GM.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "游戏与音效向",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-2175",
+      "name": "PC-98 YM2608 SoundFont",
+      "author": "Studio Emiko (original by Erika Furudo)",
+      "category": "game",
+      "license": "WTFPL（等同公有领域）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/2175",
+      "download_url": "https://musical-artifacts.com/artifacts/2175/PC-98_Soundfont.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "游戏与音效向",
+      "last_checked": "2026-12-31"
+    }
+  ]
+}

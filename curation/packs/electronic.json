@@ -1,0 +1,576 @@
+{
+  "id": "electronic",
+  "title_zh": "电子与合成",
+  "title_en": "Electronic and synth",
+  "description": "合成器与电子音色，用于电子、流行与声音设计。",
+  "count": 30,
+  "generated": "2026-12-31",
+  "policy": "仅收录 F1–F3 可再分发条目；许可、来源与最终文件以来源页为准。",
+  "entries": [
+    {
+      "id": "ia-all-in-the-fader",
+      "name": "Kurzweil K2000 ALL IN THE FADER (SF2 Samples)",
+      "author": "The GP, Aleksandr Bykov",
+      "category": "hist",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://archive.org/details/all-in-the-fader",
+      "download_url": "https://archive.org/download/all-in-the-fader/ALL IN THE FADER.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "电子与合成",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ia-brite-piano",
+      "name": "Kurzweil K2000 BRITE PIANO (SF2 Samples)",
+      "author": "The GP, Aleksandr Bykov",
+      "category": "hist",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://archive.org/details/brite-piano",
+      "download_url": "https://archive.org/download/brite-piano/BRITE PIANO.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "电子与合成",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ia-steel-string-guitar",
+      "name": "Kurzweil K2000 STEEL STRING GUITAR (SF2 Samples)",
+      "author": "The GP, Aleksandr Bykov",
+      "category": "hist",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://archive.org/details/steel-string-guitar",
+      "download_url": "https://archive.org/download/steel-string-guitar/STEEL STRING GUITAR.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "电子与合成",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ia-stereo-grand",
+      "name": "Kurzweil K2000 STEREO GRAND (SF2 Samples)",
+      "author": "The GP, Aleksandr Bykov",
+      "category": "hist",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://archive.org/details/stereo-grand",
+      "download_url": "https://archive.org/download/stereo-grand/STEREO GRAND.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "电子与合成",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ia-strummer-guitar",
+      "name": "Kurzweil K2000 STRUMMER GUITAR (SF2 Samples)",
+      "author": "Aleksandr Bykov",
+      "category": "hist",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://archive.org/details/strummer-guitar",
+      "download_url": "https://archive.org/download/strummer-guitar/STRUMMER GUITAR.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "电子与合成",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "sfz-caveman-cosmonaut",
+      "name": "Caveman Cosmonaut",
+      "author": "Karoryfer Samples",
+      "category": "synth",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [],
+      "size_mb_hint": null,
+      "source_url": "https://sfzinstruments.github.io/synthesizers",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "电子与合成",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "sfz-cowsynth",
+      "name": "Cowsynth",
+      "author": "Karoryfer Samples",
+      "category": "synth",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [],
+      "size_mb_hint": null,
+      "source_url": "https://sfzinstruments.github.io/synthesizers/cowsynth/",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "电子与合成",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "sfz-minifreak-pads",
+      "name": "Minifreak Pads",
+      "author": "SHLD Music",
+      "category": "synth",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [],
+      "size_mb_hint": null,
+      "source_url": "https://sfzinstruments.github.io/synthesizers",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "电子与合成",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "sfz-vocals",
+      "name": "Wavestate Pads",
+      "author": "SHLD Music",
+      "category": "synth",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [],
+      "size_mb_hint": null,
+      "source_url": "https://sfzinstruments.github.io/synthesizers",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "电子与合成",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ia-roland-gs-wavetable-synth",
+      "name": "Roland GS Wavetable Synth",
+      "author": "Roland Corporation",
+      "category": "hist",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://archive.org/details/roland-gs-wavetable-synth",
+      "download_url": "https://archive.org/download/roland-gs-wavetable-synth/Roland GS Wavetable Synth.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "电子与合成",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ia-yamaha-tg-300",
+      "name": "Yamaha TG 300",
+      "author": "",
+      "category": "hist",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://archive.org/details/yamaha-tg-300",
+      "download_url": "https://archive.org/download/yamaha-tg-300/Yamaha TG300.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "电子与合成",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-1092",
+      "name": "Saw 8-Detune",
+      "author": "Strix Soundfont Team",
+      "category": "synth",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/1092",
+      "download_url": "https://musical-artifacts.com/artifacts/1092/saw8detune.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "电子与合成",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-1156",
+      "name": "Acapella Group XG(S)MT88*",
+      "author": "stgiga, stin/HighCPU/YoshiLover3261/Y3261, TEMMIS, E3Kay/DoKayDoKay/OkayDoKay, Milton Paredes/MPJ Studios, Alex Mouth, Tisawem, chinadoll, Campbell Barton, Mike77154, Yingchun Soul, Concon",
+      "category": "hist",
+      "license": "WTFPL（等同公有领域）",
+      "tier": "F1",
+      "formats": [
+        "7z",
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/1156",
+      "download_url": "https://musical-artifacts.com/artifacts/1156/RiseTriadVOXY3XGMT88x2FIX3.7z",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "电子与合成",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-1258",
+      "name": "EVE burst error (PC-98) Soundfont",
+      "author": "Ryu Umemoto",
+      "category": "hist",
+      "license": "WTFPL（等同公有领域）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/1258",
+      "download_url": "https://musical-artifacts.com/artifacts/1258/EVE_burst_error__PC-98__Soundfont.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "电子与合成",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-1351",
+      "name": "little-scale's Yamaha MX100II Disklavier",
+      "author": "Placeholder Stick, little-scale",
+      "category": "hist",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/1351",
+      "download_url": "https://musical-artifacts.com/artifacts/1351/Disklavier_from_little-scale.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "电子与合成",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-1655",
+      "name": "synthetic soundfont 1.0",
+      "author": "Piotr Grochowski",
+      "category": "synth",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/1655",
+      "download_url": "https://musical-artifacts.com/artifacts/1655/synthetic_soundfont_1.0.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "电子与合成",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-1672",
+      "name": "Thurston Waffles Meow Soundfont",
+      "author": "Anapan",
+      "category": "sfx",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/1672",
+      "download_url": "https://musical-artifacts.com/artifacts/1672/Thurston_Waffles.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "电子与合成",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-1674",
+      "name": "Pleasure! (Beta 2)",
+      "author": "Yingchun Soul (Elf of Happy and Love), mirrored by strixSF2.",
+      "category": "synth",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/1674",
+      "download_url": "https://musical-artifacts.com/artifacts/1674/Pleasure_b2.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "电子与合成",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-2231",
+      "name": "Furnace FM General Midi",
+      "author": "Mx. K",
+      "category": "hist",
+      "license": "WTFPL（等同公有领域）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/2231",
+      "download_url": "https://musical-artifacts.com/artifacts/2231/Furnace_FM_General_Midi.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "电子与合成",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-2240",
+      "name": "Furnace OPL (General Midi Compatable)",
+      "author": "Mx. K",
+      "category": "hist",
+      "license": "WTFPL（等同公有领域）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/2240",
+      "download_url": "https://musical-artifacts.com/artifacts/2240/Furnace_OPL__General_Midi_Compatable_.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "电子与合成",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-2266",
+      "name": "<- |Discord Discord Revolution Soundfont| ->",
+      "author": "Melodii (AKA. MelodiiMilmshake)",
+      "category": "synth",
+      "license": "WTFPL（等同公有领域）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/2266",
+      "download_url": "https://musical-artifacts.com/artifacts/2266/DiscordDiscordRevolution.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "电子与合成",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-2423",
+      "name": "Pablemo 2023",
+      "author": "Pablemo",
+      "category": "hist",
+      "license": "WTFPL（等同公有领域）",
+      "tier": "F1",
+      "formats": [
+        "7z"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/2423",
+      "download_url": "https://musical-artifacts.com/artifacts/2423/Pablemo_2023.7z",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "电子与合成",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-2670",
+      "name": "ZFont",
+      "author": "Zalka",
+      "category": "hist",
+      "license": "WTFPL（等同公有领域）",
+      "tier": "F1",
+      "formats": [
+        "midi",
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/2670",
+      "download_url": "https://musical-artifacts.com/artifacts/2670/ZFont.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "电子与合成",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-2676",
+      "name": "HappyTreeFriends Recreated Midi Soundbanks. (my 3 versions)",
+      "author": "CupheadKrasueHTFBewilderHouseFan!",
+      "category": "hist",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "midi",
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/2676",
+      "download_url": "https://musical-artifacts.com/artifacts/2676/Ashsha_Kin_-_Mondo_sf2.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "电子与合成",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-3098",
+      "name": "Korg M1 Guitar Restored",
+      "author": "Reza Khadafi",
+      "category": "hist",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "zip"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/3098",
+      "download_url": "https://musical-artifacts.com/artifacts/3098/M1_Restored.zip",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "电子与合成",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-3102",
+      "name": "Korg Wavestation Koto Restored",
+      "author": "Reza Khadafi",
+      "category": "hist",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "zip"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/3102",
+      "download_url": "https://musical-artifacts.com/artifacts/3102/Koto.zip",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "电子与合成",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-3106",
+      "name": "Korg M1EX Pipe Organ Restored",
+      "author": "Reza Khadafi",
+      "category": "hist",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "zip"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/3106",
+      "download_url": "https://musical-artifacts.com/artifacts/3106/Korg_T1_Pipe_Organ.zip",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "电子与合成",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-3107",
+      "name": "Roland JD-800 Nylon Guitar Restored",
+      "author": "Reza Khadafi",
+      "category": "hist",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "zip"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/3107",
+      "download_url": "https://musical-artifacts.com/artifacts/3107/S1000_Nylon_Guitar.zip",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "电子与合成",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-3318",
+      "name": "Yousuke Yasui Guitar And Drums +Tek Drums SoundFont",
+      "author": "VentusArranger",
+      "category": "synth",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/3318",
+      "download_url": "https://musical-artifacts.com/artifacts/3318/Yasui__Tek.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "电子与合成",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-3331",
+      "name": "Vintage Ecuador sample pack",
+      "author": "Milton Paredes, MPJ Factory studios",
+      "category": "hist",
+      "license": "WTFPL（等同公有领域）",
+      "tier": "F1",
+      "formats": [
+        "rar"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/3331",
+      "download_url": "https://musical-artifacts.com/artifacts/3331/ecuador_vintage.rar",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "电子与合成",
+      "last_checked": "2026-12-31"
+    }
+  ]
+}

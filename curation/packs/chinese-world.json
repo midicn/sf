@@ -1,0 +1,590 @@
+{
+  "id": "chinese-world",
+  "title_zh": "中国民乐与世界音色",
+  "title_en": "Chinese and world",
+  "description": "民族/世界分类及标题中含中国、东亚或世界乐器的音色。",
+  "count": 30,
+  "generated": "2026-12-31",
+  "policy": "仅收录 F1–F3 可再分发条目；许可、来源与最终文件以来源页为准。",
+  "entries": [
+    {
+      "id": "fp-ethnic-kalimba-kalimba",
+      "name": "Kalimba",
+      "author": "FreePats project",
+      "category": "ethnic",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [
+        "sf2",
+        "sfz",
+        "wav"
+      ],
+      "size_mb_hint": 9.4,
+      "source_url": "https://freepats.zenvoid.org/Ethnic/kalimba.html",
+      "download_url": "https://freepats.zenvoid.org/Ethnic/Kalimba/Kalimba-SF2-20190723.tar.xz",
+      "hosted_url": "https://sf.midicn.com/files/kalimba-8232588e.sf2",
+      "rating": "A",
+      "rating_basis": "站内托管、宽松许可标注、字段完整；仍须核对具体样本权利。",
+      "best_for": "中国民乐与世界音色",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-ethnic-bagpipe-bagpipe",
+      "name": "Bagpipe",
+      "author": "FreePats project",
+      "category": "ethnic",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [
+        "flac",
+        "sf2",
+        "sfz",
+        "wav"
+      ],
+      "size_mb_hint": 6.8,
+      "source_url": "https://freepats.zenvoid.org/Ethnic/bagpipe.html",
+      "download_url": "https://github.com/freepats/bagpipe/releases/download/2026-08-06/Bagpipe-small-SF2-20260806.7z",
+      "hosted_url": "https://sf.midicn.com/files/bagpipe-6948bad4.sf2",
+      "rating": "A",
+      "rating_basis": "站内托管、宽松许可标注、字段完整；仍须核对具体样本权利。",
+      "best_for": "中国民乐与世界音色",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-ethnic-jaw-harp-jaw-harp",
+      "name": "Jaw Harp",
+      "author": "FreePats project",
+      "category": "ethnic",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [
+        "h2",
+        "sf2",
+        "sfz",
+        "wav"
+      ],
+      "size_mb_hint": 3.4,
+      "source_url": "https://freepats.zenvoid.org/Ethnic/jaw-harp.html",
+      "download_url": "https://freepats.zenvoid.org/Ethnic/JawHarp/JawHarp-SF2-20200606.tar.bz2",
+      "hosted_url": "https://sf.midicn.com/files/jaw-harp-d1b45d2f.sf2",
+      "rating": "A",
+      "rating_basis": "站内托管、宽松许可标注、字段完整；仍须核对具体样本权利。",
+      "best_for": "中国民乐与世界音色",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ia-httpsmusical-artifacts-comartifacts4482",
+      "name": "new super mario bros world 1 soundfont",
+      "author": "nintendo ( ripped by me )",
+      "category": "other",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://archive.org/details/httpsmusical-artifacts.comartifacts4482",
+      "download_url": "https://archive.org/download/httpsmusical-artifacts.comartifacts4482/BGM_WORLD1.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "中国民乐与世界音色",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "sfz-ganjo",
+      "name": "ganjo",
+      "author": "itsclipping",
+      "category": "ethnic",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [
+        "wav"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://sfzinstruments.github.io/folk",
+      "download_url": "https://github.com/sfzinstruments/ganjo/releases/download/v1.000/ganjo-v1.000.zip",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "中国民乐与世界音色",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "sfz-guitars",
+      "name": "Etherealwinds Harp II CE",
+      "author": "Versilian Studios LLC",
+      "category": "ethnic",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [],
+      "size_mb_hint": null,
+      "source_url": "https://sfzinstruments.github.io/folk",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "中国民乐与世界音色",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "sfz-horse-pulse",
+      "name": "Horse Pulse",
+      "author": "Karoryfer Samples",
+      "category": "ethnic",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [
+        "wav"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://sfzinstruments.github.io/folk",
+      "download_url": "https://github.com/sfzinstruments/Karoryfer.HorsePulse/releases/download/v1.000/Karoryfer_Horse_Pulse_1000.zip",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "中国民乐与世界音色",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-1353",
+      "name": "little-scale's Ukulele",
+      "author": "Placeholder Stick, little-scale",
+      "category": "ethnic",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/1353",
+      "download_url": "https://musical-artifacts.com/artifacts/1353/Ukulele_little-scale.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "中国民乐与世界音色",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-369",
+      "name": "Celtic Soundfont",
+      "author": "Michel Cöme",
+      "category": "ethnic",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/369",
+      "download_url": "https://musical-artifacts.com/artifacts/369/celtix.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "中国民乐与世界音色",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-420",
+      "name": "small-balafon-from-Burkina-Faso-sf2",
+      "author": "Isis999",
+      "category": "ethnic",
+      "license": "WTFPL（等同公有领域）",
+      "tier": "F1",
+      "formats": [
+        "sf2",
+        "zip"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/420",
+      "download_url": "https://musical-artifacts.com/artifacts/420/balafon.zip",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "中国民乐与世界音色",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-8249",
+      "name": "Makala Ukulele Plucked",
+      "author": "SuP3r_P1ckL3",
+      "category": "ethnic",
+      "license": "WTFPL（等同公有领域）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/8249",
+      "download_url": "https://musical-artifacts.com/artifacts/8249/Makala_Ukulele_Plucked.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "中国民乐与世界音色",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-8754",
+      "name": "RemyMarshal's worlds smallest soundfont (electric piano)",
+      "author": "RemyMarshal",
+      "category": "other",
+      "license": "WTFPL（等同公有领域）",
+      "tier": "F1",
+      "formats": [
+        "sf2",
+        "txt",
+        "wav",
+        "zip"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/8754",
+      "download_url": "https://musical-artifacts.com/artifacts/8754/worlds_smallest_soundfont.zip",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "中国民乐与世界音色",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-205-022-florestan-harmonica",
+      "name": "022 Florestan Harmonica",
+      "author": "Nando Florestan",
+      "category": "ethnic",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/reeds/205-022-florestan-harmonica",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "中国民乐与世界音色",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-356-out-of-africa",
+      "name": "Out of Africa",
+      "author": "?",
+      "category": "ethnic",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/soundscapes/356-out-of-africa",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "中国民乐与世界音色",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-516-early-european-instruments",
+      "name": "Early European Instruments",
+      "author": "",
+      "category": "ethnic",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/instrument-sets/516-early-european-instruments",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "中国民乐与世界音色",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-517-spirit-of-hope-gamelan-balungan-pelog",
+      "name": "Spirit of Hope gamelan balungan pelog",
+      "author": "",
+      "category": "ethnic",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/melodic-percussion/517-spirit-of-hope-gamelan-balungan-pelog",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "中国民乐与世界音色",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-674-lao-khaen",
+      "name": "Lao Khaen",
+      "author": "",
+      "category": "ethnic",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/reeds/674-lao-khaen",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "中国民乐与世界音色",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-724-vhamp",
+      "name": "Vhamp",
+      "author": "",
+      "category": "ethnic",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/organs/724-vhamp",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "中国民乐与世界音色",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-857-recorder-1-4",
+      "name": "Recorder 1.4",
+      "author": "",
+      "category": "ethnic",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/reeds/857-recorder-1-4",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "中国民乐与世界音色",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-89-seagull-acoustic-guitar",
+      "name": "Seagull Acoustic Guitar",
+      "author": "?",
+      "category": "ethnic",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/guitars/89-seagull-acoustic-guitar",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "中国民乐与世界音色",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "gh-sinshu-csharpsynthproject-res-patches-gmbank-patches-bagpipe-sfz",
+      "name": "Bagpipe",
+      "author": "sinshu",
+      "category": "ethnic",
+      "license": "MIT",
+      "tier": "F2",
+      "formats": [
+        "sfz"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://github.com/sinshu/CSharpSynthProject",
+      "download_url": "https://raw.githubusercontent.com/sinshu/CSharpSynthProject/master/RES/Patches/GMBank/patches/Bagpipe.sfz",
+      "hosted_url": null,
+      "rating": "C",
+      "rating_basis": "仅目录信息与来源链接，需自行下载、核验格式与实际音色后再使用。",
+      "best_for": "中国民乐与世界音色",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "gh-sinshu-csharpsynthproject-res-patches-gmbank-patches-banjo-sfz",
+      "name": "Banjo",
+      "author": "sinshu",
+      "category": "ethnic",
+      "license": "MIT",
+      "tier": "F2",
+      "formats": [
+        "sfz"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://github.com/sinshu/CSharpSynthProject",
+      "download_url": "https://raw.githubusercontent.com/sinshu/CSharpSynthProject/master/RES/Patches/GMBank/patches/Banjo.sfz",
+      "hosted_url": null,
+      "rating": "C",
+      "rating_basis": "仅目录信息与来源链接，需自行下载、核验格式与实际音色后再使用。",
+      "best_for": "中国民乐与世界音色",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "gh-sinshu-csharpsynthproject-res-patches-gmbank-patches-kalimba-sfz",
+      "name": "Kalimba",
+      "author": "sinshu",
+      "category": "ethnic",
+      "license": "MIT",
+      "tier": "F2",
+      "formats": [
+        "sfz"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://github.com/sinshu/CSharpSynthProject",
+      "download_url": "https://raw.githubusercontent.com/sinshu/CSharpSynthProject/master/RES/Patches/GMBank/patches/Kalimba.sfz",
+      "hosted_url": null,
+      "rating": "C",
+      "rating_basis": "仅目录信息与来源链接，需自行下载、核验格式与实际音色后再使用。",
+      "best_for": "中国民乐与世界音色",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "gh-sinshu-csharpsynthproject-res-patches-gmbank-patches-koto-sfz",
+      "name": "Koto",
+      "author": "sinshu",
+      "category": "ethnic",
+      "license": "MIT",
+      "tier": "F2",
+      "formats": [
+        "sfz"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://github.com/sinshu/CSharpSynthProject",
+      "download_url": "https://raw.githubusercontent.com/sinshu/CSharpSynthProject/master/RES/Patches/GMBank/patches/Koto.sfz",
+      "hosted_url": null,
+      "rating": "C",
+      "rating_basis": "仅目录信息与来源链接，需自行下载、核验格式与实际音色后再使用。",
+      "best_for": "中国民乐与世界音色",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "gh-sinshu-csharpsynthproject-res-patches-gmbank-patches-shakuhachi-sfz",
+      "name": "Shakuhachi",
+      "author": "sinshu",
+      "category": "ethnic",
+      "license": "MIT",
+      "tier": "F2",
+      "formats": [
+        "sfz"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://github.com/sinshu/CSharpSynthProject",
+      "download_url": "https://raw.githubusercontent.com/sinshu/CSharpSynthProject/master/RES/Patches/GMBank/patches/Shakuhachi.sfz",
+      "hosted_url": null,
+      "rating": "C",
+      "rating_basis": "仅目录信息与来源链接，需自行下载、核验格式与实际音色后再使用。",
+      "best_for": "中国民乐与世界音色",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "gh-sinshu-csharpsynthproject-res-patches-gmbank-patches-shamisen-sfz",
+      "name": "Shamisen",
+      "author": "sinshu",
+      "category": "ethnic",
+      "license": "MIT",
+      "tier": "F2",
+      "formats": [
+        "sfz"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://github.com/sinshu/CSharpSynthProject",
+      "download_url": "https://raw.githubusercontent.com/sinshu/CSharpSynthProject/master/RES/Patches/GMBank/patches/Shamisen.sfz",
+      "hosted_url": null,
+      "rating": "C",
+      "rating_basis": "仅目录信息与来源链接，需自行下载、核验格式与实际音色后再使用。",
+      "best_for": "中国民乐与世界音色",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "gh-sinshu-csharpsynthproject-res-patches-gmbank-patches-sitar-sfz",
+      "name": "Sitar",
+      "author": "sinshu",
+      "category": "ethnic",
+      "license": "MIT",
+      "tier": "F2",
+      "formats": [
+        "sfz"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://github.com/sinshu/CSharpSynthProject",
+      "download_url": "https://raw.githubusercontent.com/sinshu/CSharpSynthProject/master/RES/Patches/GMBank/patches/Sitar.sfz",
+      "hosted_url": null,
+      "rating": "C",
+      "rating_basis": "仅目录信息与来源链接，需自行下载、核验格式与实际音色后再使用。",
+      "best_for": "中国民乐与世界音色",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ia-gs-yodel-boi-what-a-mario-world-overworld-super-mario-advance-soundfont",
+      "name": "what a mario world Overworld (Super Mario Advance Soundfont)",
+      "author": "Yodel Boi",
+      "category": "other",
+      "license": "CC BY 4.0",
+      "tier": "F2",
+      "formats": [],
+      "size_mb_hint": null,
+      "source_url": "https://archive.org/details/gs_yodel-boi-what-a-mario-world-overworld-super-mario-advance-soundfont",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "C",
+      "rating_basis": "仅目录信息与来源链接，需自行下载、核验格式与实际音色后再使用。",
+      "best_for": "中国民乐与世界音色",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-1487",
+      "name": "Multi Kalimba",
+      "author": "A1219",
+      "category": "ethnic",
+      "license": "CC BY",
+      "tier": "F2",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/1487",
+      "download_url": "https://musical-artifacts.com/artifacts/1487/MultiKalimba.sf2",
+      "hosted_url": null,
+      "rating": "C",
+      "rating_basis": "仅目录信息与来源链接，需自行下载、核验格式与实际音色后再使用。",
+      "best_for": "中国民乐与世界音色",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-3412",
+      "name": "OnuteFont",
+      "author": "OnuteWORLD Server Ltd.",
+      "category": "other",
+      "license": "CC BY 3.0",
+      "tier": "F2",
+      "formats": [
+        "sf2",
+        "zip"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/3412",
+      "download_url": "https://musical-artifacts.com/artifacts/3412/onutefont-update.zip",
+      "hosted_url": null,
+      "rating": "C",
+      "rating_basis": "仅目录信息与来源链接，需自行下载、核验格式与实际音色后再使用。",
+      "best_for": "中国民乐与世界音色",
+      "last_checked": "2026-12-31"
+    }
+  ]
+}

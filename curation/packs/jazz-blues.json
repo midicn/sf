@@ -1,0 +1,612 @@
+{
+  "id": "jazz-blues",
+  "title_zh": "爵士与布鲁斯",
+  "title_en": "Jazz and blues",
+  "description": "钢琴、风琴、吉他、贝斯与管乐中适合爵士/布鲁斯语汇的音色。",
+  "count": 30,
+  "generated": "2026-12-31",
+  "policy": "仅收录 F1–F3 可再分发条目；许可、来源与最终文件以来源页为准。",
+  "entries": [
+    {
+      "id": "fp-guitar-acoustic-guitar-spanish-classical-guitar",
+      "name": "Spanish classical guitar",
+      "author": "FreePats project",
+      "category": "guitar",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [
+        "flac",
+        "sf2",
+        "sfz",
+        "wav"
+      ],
+      "size_mb_hint": 18.9,
+      "source_url": "https://freepats.zenvoid.org/Guitar/acoustic-guitar.html",
+      "download_url": "https://freepats.zenvoid.org/Guitar/SpanishClassicalGuitar/SpanishClassicalGuitar-SF2-20190618.7z",
+      "hosted_url": "https://sf.midicn.com/files/spanish-classical-guitar-0d4c08ea.sf2",
+      "rating": "A",
+      "rating_basis": "站内托管、宽松许可标注、字段完整；仍须核对具体样本权利。",
+      "best_for": "爵士与布鲁斯",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-organ-electric-organ-percussive-organ-emulation",
+      "name": "Percussive organ emulation",
+      "author": "FreePats project",
+      "category": "organ",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [
+        "sf2",
+        "sfz",
+        "wav"
+      ],
+      "size_mb_hint": 13.9,
+      "source_url": "https://freepats.zenvoid.org/Organ/electric-organ.html",
+      "download_url": "https://freepats.zenvoid.org/Organ/PercussiveOrganEmulation/PercussiveOrganEmulation-SF2-20190715.tar.xz",
+      "hosted_url": "https://sf.midicn.com/files/percussive-organ-emulation-468bd7a2.sf2",
+      "rating": "A",
+      "rating_basis": "站内托管、宽松许可标注、字段完整；仍须核对具体样本权利。",
+      "best_for": "爵士与布鲁斯",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-organ-pipe-organ-church-organ-emulation",
+      "name": "Church Organ Emulation",
+      "author": "Fons Adriaensen",
+      "category": "organ",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [
+        "sf2",
+        "sfz",
+        "wav"
+      ],
+      "size_mb_hint": 13.8,
+      "source_url": "https://freepats.zenvoid.org/Organ/pipe-organ.html",
+      "download_url": "https://freepats.zenvoid.org/Organ/ChurchOrganEmulation/ChurchOrganEmulation-SF2-20190924.tar.xz",
+      "hosted_url": "https://sf.midicn.com/files/church-organ-emulation-15b8d2ba.sf2",
+      "rating": "A",
+      "rating_basis": "站内托管、宽松许可标注、字段完整；仍须核对具体样本权利。",
+      "best_for": "爵士与布鲁斯",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-organ-electric-organ-rock-organ-emulation",
+      "name": "Rock organ emulation",
+      "author": "FreePats project",
+      "category": "organ",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [
+        "sf2",
+        "sfz",
+        "wav"
+      ],
+      "size_mb_hint": 13.0,
+      "source_url": "https://freepats.zenvoid.org/Organ/electric-organ.html",
+      "download_url": "https://freepats.zenvoid.org/Organ/RockOrganEmulation/RockOrganEmulation-SF2-20190715.tar.xz",
+      "hosted_url": "https://sf.midicn.com/files/rock-organ-emulation-994f7982.sf2",
+      "rating": "A",
+      "rating_basis": "站内托管、宽松许可标注、字段完整；仍须核对具体样本权利。",
+      "best_for": "爵士与布鲁斯",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-electricguitar-clean-electric-guitar-fsbs-electric-guitar-clean-1",
+      "name": "FSBS Electric Guitar Clean #1",
+      "author": "FreePats project",
+      "category": "guitar",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [
+        "flac",
+        "sf2",
+        "sfz",
+        "wav"
+      ],
+      "size_mb_hint": 10.4,
+      "source_url": "https://freepats.zenvoid.org/ElectricGuitar/clean-electric-guitar.html",
+      "download_url": "https://github.com/freepats/electric-guitar-FSBS-clean/releases/download/2026-08-07/EGuitarFSBS-clean-bridge-small-SF2-20260807.7z",
+      "hosted_url": "https://sf.midicn.com/files/fsbs-electric-guitar-clean-1-a58803ac.sf2",
+      "rating": "A",
+      "rating_basis": "站内托管、宽松许可标注、字段完整；仍须核对具体样本权利。",
+      "best_for": "爵士与布鲁斯",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-electricguitar-clean-electric-guitar-fsbs-electric-guitar-clean-2-jazz",
+      "name": "FSBS Electric Guitar Clean #2 (Jazz)",
+      "author": "FreePats project",
+      "category": "guitar",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [
+        "flac",
+        "sf2",
+        "sfz",
+        "wav"
+      ],
+      "size_mb_hint": 7.4,
+      "source_url": "https://freepats.zenvoid.org/ElectricGuitar/clean-electric-guitar.html",
+      "download_url": "https://github.com/freepats/electric-guitar-FSBS-jazz/releases/download/2026-08-07/EGuitarFSBS-jazz-bridge-small-SF2-20260807.7z",
+      "hosted_url": "https://sf.midicn.com/files/fsbs-electric-guitar-clean-2-jazz-1baca0eb.sf2",
+      "rating": "A",
+      "rating_basis": "站内托管、宽松许可标注、字段完整；仍须核对具体样本权利。",
+      "best_for": "爵士与布鲁斯",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-organ-electric-organ-drawbar-organ-emulation",
+      "name": "Drawbar organ emulation",
+      "author": "Roberto",
+      "category": "organ",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [
+        "sf2",
+        "sfz",
+        "wav"
+      ],
+      "size_mb_hint": 6.2,
+      "source_url": "https://freepats.zenvoid.org/Organ/electric-organ.html",
+      "download_url": "https://freepats.zenvoid.org/Organ/DrawbarOrganEmulation/DrawbarOrganEmulation-SF2-20190712.tar.xz",
+      "hosted_url": "https://sf.midicn.com/files/drawbar-organ-emulation-200b7d76.sf2",
+      "rating": "A",
+      "rating_basis": "站内托管、宽松许可标注、字段完整；仍须核对具体样本权利。",
+      "best_for": "爵士与布鲁斯",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-electricguitar-clean-electric-bass-bass-guitar-yr",
+      "name": "Bass Guitar YR",
+      "author": "Andrea Biasior",
+      "category": "guitar",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [
+        "flac",
+        "sf2",
+        "sfz",
+        "wav"
+      ],
+      "size_mb_hint": 3.4,
+      "source_url": "https://freepats.zenvoid.org/ElectricGuitar/clean-electric-bass.html",
+      "download_url": "https://github.com/freepats/electric-bass-YR/releases/download/2019-09-30/PickedBassYR-SF2-20190930.7z",
+      "hosted_url": "https://sf.midicn.com/files/bass-guitar-yr-b16f6666.sf2",
+      "rating": "A",
+      "rating_basis": "站内托管、宽松许可标注、字段完整；仍须核对具体样本权利。",
+      "best_for": "爵士与布鲁斯",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-guitarfamily-ukulele-ukulele",
+      "name": "Ukulele",
+      "author": "FreePats project",
+      "category": "guitar",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [
+        "flac",
+        "sf2",
+        "sfz",
+        "wav"
+      ],
+      "size_mb_hint": 2.5,
+      "source_url": "https://freepats.zenvoid.org/GuitarFamily/ukulele.html",
+      "download_url": "https://github.com/freepats/ukulele1/releases/download/2026-08-11/Ukulele-SF2-20260811.7z",
+      "hosted_url": "https://sf.midicn.com/files/ukulele-7dea9ce3.sf2",
+      "rating": "A",
+      "rating_basis": "站内托管、宽松许可标注、字段完整；仍须核对具体样本权利。",
+      "best_for": "爵士与布鲁斯",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-electricguitar-clean-electric-guitar-fsbs-electric-guitar-direct",
+      "name": "FSBS Electric Guitar Direct",
+      "author": "FreePats project",
+      "category": "guitar",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [
+        "flac",
+        "sf2",
+        "sfz",
+        "wav"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://freepats.zenvoid.org/ElectricGuitar/clean-electric-guitar.html",
+      "download_url": "https://github.com/freepats/electric-guitar-FSBS-direct/releases/download/2022-09-11/EGuitarFSBS-direct-SF2-20220911.7z",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "爵士与布鲁斯",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-electricguitar-distorted-electric-guitar-fsbs-electric-guitar-distorted-1",
+      "name": "FSBS Electric Guitar Distorted #1",
+      "author": "FreePats project",
+      "category": "guitar",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [
+        "flac",
+        "sf2",
+        "sfz",
+        "wav"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://freepats.zenvoid.org/ElectricGuitar/distorted-electric-guitar.html",
+      "download_url": "https://github.com/freepats/electric-guitar-FSBS-dist1/releases/download/2022-09-11/EGuitarFSBS-dist1-SF2-20220911.7z",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "爵士与布鲁斯",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-electricguitar-distorted-electric-guitar-fsbs-electric-guitar-distorted-2",
+      "name": "FSBS Electric Guitar Distorted #2",
+      "author": "FreePats project",
+      "category": "guitar",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [
+        "flac",
+        "sf2",
+        "sfz",
+        "wav"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://freepats.zenvoid.org/ElectricGuitar/distorted-electric-guitar.html",
+      "download_url": "https://github.com/freepats/electric-guitar-FSBS-dist2/releases/download/2022-09-11/EGuitarFSBS-dist2-SF2-20220911.7z",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "爵士与布鲁斯",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-organ-accordion-button-accordion-hn",
+      "name": "Button Accordion HN",
+      "author": "Jeff Stauffer",
+      "category": "organ",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [
+        "flac",
+        "sfz",
+        "wav"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://freepats.zenvoid.org/Organ/accordion.html",
+      "download_url": "https://github.com/freepats/button-accordion-HN/releases/download/2024-03-29/ButtonAccordionHN-SFZ+FLAC-20240329.7z",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "爵士与布鲁斯",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "sfz-black-and-blue-basses",
+      "name": "Black And Blue Basses",
+      "author": "Karoryfer Samples",
+      "category": "guitar",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [
+        "wav"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://sfzinstruments.github.io/basses",
+      "download_url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/releases/download/v1.001/Black_And_Blue_Basses_1001.zip",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "爵士与布鲁斯",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "sfz-black-and-green-guitars",
+      "name": "Black_And_Green_Guitars",
+      "author": "Karoryfer Samples",
+      "category": "guitar",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [
+        "wav"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://sfzinstruments.github.io/guitars",
+      "download_url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/releases/download/v1.000/Karoryfer_Black_And_Green_Guitars_1000.zip",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "爵士与布鲁斯",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "sfz-emilyguitar",
+      "name": "Emilyguitar",
+      "author": "Karoryfer Samples",
+      "category": "guitar",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [],
+      "size_mb_hint": null,
+      "source_url": "https://sfzinstruments.github.io/guitars/emilyguitar/",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "爵士与布鲁斯",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "sfz-fashionbass",
+      "name": "Fashionbass",
+      "author": "Karoryfer Samples",
+      "category": "guitar",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [
+        "wav"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://sfzinstruments.github.io/basses/fashionbass/",
+      "download_url": "https://github.com/sfzinstruments/karoryfer.fashionbass/releases/download/v1.001/Karoryfer.Fashionbass.v1.001.zip",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "爵士与布鲁斯",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "sfz-growlybass",
+      "name": "Growlybass",
+      "author": "Karoryfer Samples",
+      "category": "guitar",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [
+        "wav"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://sfzinstruments.github.io/basses/growlybass/",
+      "download_url": "https://github.com/sfzinstruments/karoryfer.growlybass/releases/download/v1.002/Karoryfer.Growlybass.v1.002.zip",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "爵士与布鲁斯",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "sfz-pastabass",
+      "name": "Pastabass",
+      "author": "Karoryfer Samples",
+      "category": "guitar",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [
+        "wav"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://sfzinstruments.github.io/basses/pastabass/",
+      "download_url": "https://github.com/sfzinstruments/karoryfer.pastabass/releases/download/v1.101/Karoryfer.Pastabass.v1.101.zip",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "爵士与布鲁斯",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "sfz-shinyguitar",
+      "name": "Shinyguitar",
+      "author": "Karoryfer Samples",
+      "category": "guitar",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [],
+      "size_mb_hint": null,
+      "source_url": "https://sfzinstruments.github.io/guitars/shinyguitar/",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "爵士与布鲁斯",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "sfz-swagbass",
+      "name": "Swagbass",
+      "author": "Karoryfer Samples",
+      "category": "guitar",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [
+        "wav"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://sfzinstruments.github.io/basses/swagbass/",
+      "download_url": "https://github.com/sfzinstruments/karoryfer.swagbass/releases/download/v1.001/Karoryfer.Swagbass.v1.001.zip",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "爵士与布鲁斯",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-2745",
+      "name": "Kona K2 Series K2T Acoustic-Electric Guitar",
+      "author": "Kaesufurr",
+      "category": "guitar",
+      "license": "WTFPL（等同公有领域）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/2745",
+      "download_url": "https://musical-artifacts.com/artifacts/2745/GuitarA.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "爵士与布鲁斯",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-361",
+      "name": "Otto's Fretlessbass Soundfont",
+      "author": "C.W.Budde & Otto's Bass",
+      "category": "guitar",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/361",
+      "download_url": "https://musical-artifacts.com/artifacts/361/ottofret.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "爵士与布鲁斯",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-370",
+      "name": "Dirty Major Power Chords Soundfont",
+      "author": "CDGillis",
+      "category": "guitar",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/370",
+      "download_url": "https://musical-artifacts.com/artifacts/370/drty_majpwr_chords.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "爵士与布鲁斯",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-389",
+      "name": "Florestan Piano",
+      "author": "Nando Florestan",
+      "category": "piano",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/389",
+      "download_url": "https://musical-artifacts.com/artifacts/389/000_Florestan_Piano.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "爵士与布鲁斯",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-399",
+      "name": "Florestan Contrabassoon",
+      "author": "Nando Florestan",
+      "category": "guitar",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/399",
+      "download_url": "https://musical-artifacts.com/artifacts/399/076_Florestan_Contrabassoon.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "爵士与布鲁斯",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-584",
+      "name": "FM Electric Piano",
+      "author": "Strix SoundFont Team",
+      "category": "piano",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "sf2",
+        "zip"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/584",
+      "download_url": "https://musical-artifacts.com/artifacts/584/FM_Electric_Piano.zip",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "爵士与布鲁斯",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-6688",
+      "name": "Marigold's Power Guitar Soundfont",
+      "author": "Marigold",
+      "category": "guitar",
+      "license": "WTFPL（等同公有领域）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/6688",
+      "download_url": "https://musical-artifacts.com/artifacts/6688/Shreddage_2_but_its_a_Leadable_Sf2.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "爵士与布鲁斯",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-8629",
+      "name": "Super 5",
+      "author": "Myself - Aaron Gleason",
+      "category": "piano",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/8629",
+      "download_url": "https://musical-artifacts.com/artifacts/8629/SUPER5.SF2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "爵士与布鲁斯",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-101-m3r-organs",
+      "name": "M3R organs",
+      "author": "Guido Scognamiglio",
+      "category": "organ",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/organs/101-m3r-organs",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "爵士与布鲁斯",
+      "last_checked": "2026-12-31"
+    }
+  ]
+}

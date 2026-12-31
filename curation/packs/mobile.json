@@ -1,0 +1,581 @@
+{
+  "id": "mobile",
+  "title_zh": "移动设备友好",
+  "title_en": "Mobile friendly",
+  "description": "体积较小、格式通用的音色候选；移动端仍需实际加载测试。",
+  "count": 30,
+  "generated": "2026-12-31",
+  "policy": "仅收录 F1–F3 可再分发条目；许可、来源与最终文件以来源页为准。",
+  "entries": [
+    {
+      "id": "ia-zappakit-sf2",
+      "name": "Zappa Kit.sf2",
+      "author": "rabid47",
+      "category": "drum",
+      "license": "CC0",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://archive.org/details/ZappaKit.sf2",
+      "download_url": "https://archive.org/download/ZappaKit.sf2/ZappaKit.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "移动设备友好",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-363",
+      "name": "Basement Noise v1.0 Soundfont",
+      "author": "Erik Hermansen",
+      "category": "drum",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/363",
+      "download_url": "https://musical-artifacts.com/artifacts/363/basementnoise1.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "移动设备友好",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-364",
+      "name": "Industromatic v1.0 Soundfont",
+      "author": "Erik Hermansen",
+      "category": "drum",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/364",
+      "download_url": "https://musical-artifacts.com/artifacts/364/industromatic.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "移动设备友好",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-365",
+      "name": "Shaun's Drum Loops 2 Soundfont",
+      "author": "Shaun Hunt",
+      "category": "drum",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/365",
+      "download_url": "https://musical-artifacts.com/artifacts/365/shauns_drum_loops_2.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "移动设备友好",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-366",
+      "name": "Shaun's Drum Loops 3 Soundfont",
+      "author": "Shaun Hunt",
+      "category": "drum",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/366",
+      "download_url": "https://musical-artifacts.com/artifacts/366/shauns_drum_loops_3.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "移动设备友好",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-367",
+      "name": "Shaun's Drum Loops 4 Soundfont",
+      "author": "Shaun Hunt",
+      "category": "drum",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/367",
+      "download_url": "https://musical-artifacts.com/artifacts/367/shauns_drum_loops_4.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "移动设备友好",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-374",
+      "name": "Shaun's Drum Loops 1 Soundfont",
+      "author": "Shaun Hunt",
+      "category": "drum",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/374",
+      "download_url": "https://www.musical-artifacts.com/artifacts/374/shauns_drum_loops_1.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "移动设备友好",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-416",
+      "name": "marimba-deadstroke-ff-sf2",
+      "author": "isis999",
+      "category": "drum",
+      "license": "WTFPL（等同公有领域）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/416",
+      "download_url": "https://musical-artifacts.com/artifacts/416/marimba-deadstroke.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "移动设备友好",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-417",
+      "name": "vibraphone-sustain-ff-sf2",
+      "author": "isis999",
+      "category": "drum",
+      "license": "WTFPL（等同公有领域）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/417",
+      "download_url": "https://musical-artifacts.com/artifacts/417/vibraphone-sustain-ff.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "移动设备友好",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-6478",
+      "name": "jd_rockkit1.sf2",
+      "author": "no idea",
+      "category": "drum",
+      "license": "WTFPL（等同公有领域）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/6478",
+      "download_url": "https://musical-artifacts.com/artifacts/6478/jd_rockkit1.zip",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "移动设备友好",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-6554",
+      "name": "The Definitive Perfect Drums Soundfont (V1, Fixed Banks)",
+      "author": "TEC Again (original by lukinhas)",
+      "category": "drum",
+      "license": "WTFPL（等同公有领域）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/6554",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "移动设备友好",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-889",
+      "name": "Custom Drums by JJ MH v2",
+      "author": "JJ MH",
+      "category": "drum",
+      "license": "WTFPL（等同公有领域）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/889",
+      "download_url": "https://musical-artifacts.com/artifacts/889/Custom_Drums_by_JJ_MH_v2.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "移动设备友好",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-1162-drums-by-minii",
+      "name": "Drums by Minii",
+      "author": "",
+      "category": "drum",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/unpitched-percussion/1162-drums-by-minii",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "移动设备友好",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-117-kawai-stereo-grand",
+      "name": "Kawai Stereo Grand",
+      "author": "Matias Rockas",
+      "category": "piano",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/pianos/117-kawai-stereo-grand",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "移动设备友好",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-1177-tophatfont",
+      "name": "TopHatFont",
+      "author": "",
+      "category": "synth",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/instrument-sets/1177-tophatfont",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "移动设备友好",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-1179-aladdin-snes",
+      "name": "aladdin snes",
+      "author": "",
+      "category": "synth",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/instrument-sets/1179-aladdin-snes",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "移动设备友好",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-119-piano-set",
+      "name": "Piano set",
+      "author": "Stephane Bernard",
+      "category": "piano",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/pianos/119-piano-set",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "移动设备友好",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-120-u20-piano",
+      "name": "U20 piano",
+      "author": "Matias Rockas",
+      "category": "piano",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/pianos/120-u20-piano",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "移动设备友好",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-122-crystal-rhodes-piano",
+      "name": "Crystal Rhodes Piano",
+      "author": "?",
+      "category": "piano",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/pianos/122-crystal-rhodes-piano",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "移动设备友好",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-125-piano-and-strings",
+      "name": "Piano and Strings",
+      "author": "?",
+      "category": "piano",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/pianos/125-piano-and-strings",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "移动设备友好",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-127-velocity-grand-piano",
+      "name": "Velocity Grand Piano",
+      "author": "?",
+      "category": "piano",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/pianos/127-velocity-grand-piano",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "移动设备友好",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-1285-peggle-soundfont",
+      "name": "Peggle Soundfont",
+      "author": "",
+      "category": "piano",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/pianos/1285-peggle-soundfont",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "移动设备友好",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-1325-glitched-piano-soundfont",
+      "name": "Glitched Piano Soundfont",
+      "author": "",
+      "category": "piano",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/pianos/1325-glitched-piano-soundfont",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "移动设备友好",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-1427-wonder-boy",
+      "name": "wonder boy",
+      "author": "",
+      "category": "gm",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/instrument-sets/1427-wonder-boy",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "移动设备友好",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-1428-lester-the-unlikely-snes-soundfont",
+      "name": "Lester the Unlikely (SNES) Soundfont",
+      "author": "",
+      "category": "synth",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/instrument-sets/1428-lester-the-unlikely-snes-soundfont",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "移动设备友好",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-1485-huaji",
+      "name": "Huaji",
+      "author": "",
+      "category": "gm",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/instrument-sets/1485-huaji",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "移动设备友好",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-1495-crash-of-the-titans-gba",
+      "name": "Crash of the Titans GBA",
+      "author": "",
+      "category": "gm",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/loop-rhythm/1495-crash-of-the-titans-gba",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "移动设备友好",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-1542-clarinet-synth",
+      "name": "Clarinet Synth",
+      "author": "",
+      "category": "synth",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/reeds/1542-clarinet-synth",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "移动设备友好",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-1574-tallinfilm-instrument-kit-v1-0",
+      "name": "Tallinfilm Instrument Kit (V1.0)",
+      "author": "",
+      "category": "piano",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/pianos/1574-tallinfilm-instrument-kit-v1-0",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "移动设备友好",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-1590-tallinfilm-instrument-kit-v1-2",
+      "name": "Tallinfilm Instrument Kit (V1.2)",
+      "author": "",
+      "category": "piano",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/pianos/1590-tallinfilm-instrument-kit-v1-2",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "移动设备友好",
+      "last_checked": "2026-12-31"
+    }
+  ]
+}

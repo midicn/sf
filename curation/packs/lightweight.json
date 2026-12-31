@@ -1,0 +1,587 @@
+{
+  "id": "lightweight",
+  "title_zh": "轻量小体积",
+  "title_en": "Lightweight",
+  "description": "站内托管优先且体积指标较小的音色，便于快速加载。",
+  "count": 30,
+  "generated": "2026-12-31",
+  "policy": "仅收录 F1–F3 可再分发条目；许可、来源与最终文件以来源页为准。",
+  "entries": [
+    {
+      "id": "ma-1136",
+      "name": "GeneralTrash Soundfont",
+      "author": "Alif Maharendra Sihombing",
+      "category": "gm",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/1136",
+      "download_url": "https://musical-artifacts.com/artifacts/1136/GeneralTrash_Soundfont.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "轻量小体积",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-2410",
+      "name": "Half Life 1 Crowbar GM Soundfont",
+      "author": "TheFunnyMan",
+      "category": "gm",
+      "license": "WTFPL（等同公有领域）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/2410",
+      "download_url": "https://musical-artifacts.com/artifacts/2410/HL1_Crowbar_Soundfont.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "轻量小体积",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-362",
+      "name": "Xiaod Bank Soundfont",
+      "author": "Xiaod",
+      "category": "gm",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/362",
+      "download_url": "https://musical-artifacts.com/artifacts/362/xioad_bank.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "轻量小体积",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-412",
+      "name": "20 synths",
+      "author": "Stephen Rich",
+      "category": "synth",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/412",
+      "download_url": "https://musical-artifacts.com/artifacts/412/20_synths.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "轻量小体积",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-4695",
+      "name": "Witch's Strat",
+      "author": "Witch's Cadence",
+      "category": "synth",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/4695",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "轻量小体积",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-495",
+      "name": "Series 30 Synth (Original)",
+      "author": "Nokia Corporation",
+      "category": "gm",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "bsb",
+        "dls",
+        "raw",
+        "sf2",
+        "zip"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/495",
+      "download_url": "https://musical-artifacts.com/artifacts/495/Nokia_S30.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "轻量小体积",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-593",
+      "name": "DSOUNDFONT Lite",
+      "author": "strixSF2",
+      "category": "gm",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/593",
+      "download_url": "https://musical-artifacts.com/artifacts/593/DSF_Lite_V5.0.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "轻量小体积",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-5950",
+      "name": "SumterNokia Ultra Embedded GM Soundbank (21.53 MB)",
+      "author": "Roe_2012",
+      "category": "gm",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/5950",
+      "download_url": "https://musical-artifacts.com/artifacts/5950/SumterNokiaUltra_GM.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "轻量小体积",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-5984",
+      "name": "SumterNokia Ultimate Embedded GM Soundbank (26.62 MB)",
+      "author": "Roe_2012",
+      "category": "gm",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/5984",
+      "download_url": "https://musical-artifacts.com/artifacts/5984/SumterNokiaUltimate_GM.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "轻量小体积",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-633",
+      "name": "airfont 340",
+      "author": "Milton Paredes, Mpj factory studios",
+      "category": "gm",
+      "license": "WTFPL（等同公有领域）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/633",
+      "download_url": "https://musical-artifacts.com/artifacts/633/Airfont_340.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "轻量小体积",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-635",
+      "name": "airfont 380Final",
+      "author": "Milton Paredes, mpj factory studios",
+      "category": "gm",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/635",
+      "download_url": "https://musical-artifacts.com/artifacts/635/Airfont_380_final.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "轻量小体积",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-703",
+      "name": "DSoundFont Plus",
+      "author": "Strix SoundFont Team",
+      "category": "gm",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/703",
+      "download_url": "https://musical-artifacts.com/artifacts/703/DSoundFont_Plus_V4.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "轻量小体积",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-704",
+      "name": "DSoundFont",
+      "author": "strix Soundfont Team",
+      "category": "gm",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/704",
+      "download_url": "https://musical-artifacts.com/artifacts/704/DSoundFontV4.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "轻量小体积",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-708",
+      "name": "Massive Pad 1",
+      "author": "Strix SoundFont Team",
+      "category": "synth",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/708",
+      "download_url": "https://musical-artifacts.com/artifacts/708/MassivePad1.sf2",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "轻量小体积",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-7742",
+      "name": "synthetic soundfont 2.0",
+      "author": "Piotr Grochowski",
+      "category": "synth",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "formats": [
+        "cpp",
+        "sf2",
+        "zip"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://musical-artifacts.com/artifacts/7742",
+      "download_url": "https://musical-artifacts.com/artifacts/7742/synthetic_soundfont_2.0.zip",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "轻量小体积",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-1009-small-soundfont",
+      "name": "Small Soundfont",
+      "author": "",
+      "category": "synth",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/instrument-sets/1009-small-soundfont",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "轻量小体积",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-1064-soft-piano-1",
+      "name": "Soft Piano 1",
+      "author": "",
+      "category": "piano",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/pianos/1064-soft-piano-1",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "轻量小体积",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-1071-clarinet-fm",
+      "name": "Clarinet FM",
+      "author": "",
+      "category": "synth",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/reeds/1071-clarinet-fm",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "轻量小体积",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-1072-gaia-piano-not",
+      "name": "Gaia Piano Not",
+      "author": "",
+      "category": "piano",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/pianos/1072-gaia-piano-not",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "轻量小体积",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-1076-black-knife-lead",
+      "name": "Black Knife Lead",
+      "author": "",
+      "category": "synth",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/synthesizers/1076-black-knife-lead",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "轻量小体积",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-1097-dutycycleutsf2",
+      "name": "DutyCycleUTsf2",
+      "author": "",
+      "category": "synth",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/synthesizers/1097-dutycycleutsf2",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "轻量小体积",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-1110-rubber-band",
+      "name": "Rubber band",
+      "author": "",
+      "category": "synth",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/unclassifiable/1110-rubber-band",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "轻量小体积",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-1112-5c34m",
+      "name": "5C34M!!",
+      "author": "",
+      "category": "synth",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/synthesizers/1112-5c34m",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "轻量小体积",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-1123-multilaser-up-play-p9076-sc6531",
+      "name": "Multilaser UP Play P9076 SC6531",
+      "author": "",
+      "category": "gm",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/instrument-sets/1123-multilaser-up-play-p9076-sc6531",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "轻量小体积",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-113-nine-foot-grand",
+      "name": "Nine-foot grand",
+      "author": "Tim Swartz",
+      "category": "piano",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/pianos/113-nine-foot-grand",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "轻量小体积",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-115-little-grand-piano",
+      "name": "Little grand piano",
+      "author": "?",
+      "category": "piano",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/pianos/115-little-grand-piano",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "轻量小体积",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-1150-undertale-mettaton-s-dialogue",
+      "name": "Undertale - Mettaton&#039;s Dialogue",
+      "author": "",
+      "category": "sfx",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/sound-effects/1150-undertale-mettaton-s-dialogue",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "轻量小体积",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-1159-taz-mania-snes",
+      "name": "TAZ MANIA SNES",
+      "author": "",
+      "category": "synth",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/instrument-sets/1159-taz-mania-snes",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "轻量小体积",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-116-j-rhodes",
+      "name": "J-Rhodes",
+      "author": "Jeff Learman",
+      "category": "piano",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/pianos/116-j-rhodes",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "轻量小体积",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-1166-bebe-kids-snes",
+      "name": "bebe kids snes",
+      "author": "",
+      "category": "sfx",
+      "license": "公有领域",
+      "tier": "F1",
+      "formats": [
+        "sf2"
+      ],
+      "size_mb_hint": null,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/sound-effects/1166-bebe-kids-snes",
+      "download_url": "",
+      "hosted_url": null,
+      "rating": "B",
+      "rating_basis": "宽松许可标注但未站内托管；需从来源页下载核对。",
+      "best_for": "轻量小体积",
+      "last_checked": "2026-12-31"
+    }
+  ]
+}

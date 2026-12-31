@@ -1,0 +1,50 @@
+{
+  "version": "1.0",
+  "generated": "2026-12-31",
+  "source_entries": 2492,
+  "eligible_entries": 2492,
+  "pack_count": 8,
+  "total_pack_entries": 240,
+  "packs": [
+    {
+      "id": "starter",
+      "title_zh": "新手第一套",
+      "count": 30
+    },
+    {
+      "id": "orchestral",
+      "title_zh": "古典管弦",
+      "count": 30
+    },
+    {
+      "id": "electronic",
+      "title_zh": "电子与合成",
+      "count": 30
+    },
+    {
+      "id": "chinese-world",
+      "title_zh": "中国民乐与世界音色",
+      "count": 30
+    },
+    {
+      "id": "jazz-blues",
+      "title_zh": "爵士与布鲁斯",
+      "count": 30
+    },
+    {
+      "id": "lightweight",
+      "title_zh": "轻量小体积",
+      "count": 30
+    },
+    {
+      "id": "mobile",
+      "title_zh": "移动设备友好",
+      "count": 30
+    },
+    {
+      "id": "game-sfx",
+      "title_zh": "游戏与音效向",
+      "count": 30
+    }
+  ]
+}

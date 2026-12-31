@@ -1,0 +1,2008 @@
+{
+  "generated": "2026-12-31",
+  "count": 100,
+  "hosted_ready": 47,
+  "note": "100 个试听编目；其中 hosted 条目已有站内文件，local-render 条目需按 demo_spec 在本地渲染。",
+  "items": [
+    {
+      "id": "fp-percussion-electric-percussion-freepats-synthesizer-percussion",
+      "name": "FreePats synthesizer percussion",
+      "author": "FreePats project",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "h2",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/Percussion/electric-percussion.html",
+      "hosted_url": "https://sf.midicn.com/files/freepats-synthesizer-percussion-b732f685.sf2",
+      "download_url": "https://freepats.zenvoid.org/Percussion/SynthesizerPercussion/SynthesizerPercussion-SF2-20220718.7z",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-chromaticpercussion-xylophone-xylophone",
+      "name": "Xylophone",
+      "author": "Versilian Studios LLC",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "flac",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/ChromaticPercussion/xylophone.html",
+      "hosted_url": "https://sf.midicn.com/files/xylophone-d831fab1.sf2",
+      "download_url": "https://freepats.zenvoid.org/ChromaticPercussion/Xylophone1/Xylophone-MediumMallets-SF2-20200706.tar.xz",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-chromaticpercussion-tubular-bells-tubular-bells",
+      "name": "Tubular Bells",
+      "author": "Versilian Studios LLC",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "flac",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/ChromaticPercussion/tubular-bells.html",
+      "hosted_url": "https://sf.midicn.com/files/tubular-bells-c65f95fa.sf2",
+      "download_url": "https://github.com/freepats/tubular-bells1/releases/download/2024-11-30/TubularBells-small-SF2-20241130.7z",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-percussion-orchestral-percussion-timpani",
+      "name": "Timpani",
+      "author": "Versilian Studios LLC",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "flac",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/Percussion/orchestral-percussion.html",
+      "hosted_url": "https://sf.midicn.com/files/timpani-f4f133d6.sf2",
+      "download_url": "https://github.com/freepats/timpani/releases/download/2024-08-10/Timpani-SF2-20240810.7z",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-percussion-world-and-rare-percussion-world-percussion",
+      "name": "World percussion",
+      "author": "Versilian Studios LLC",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "flac",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/Percussion/world-and-rare-percussion.html",
+      "hosted_url": "https://sf.midicn.com/files/world-percussion-0a848e8c.sf2",
+      "download_url": "https://github.com/freepats/world-percussion/releases/download/2020-09-05/WorldPercussion-SF2-20200905.7z",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-chromaticpercussion-glass-glasses-of-water",
+      "name": "Glasses of water",
+      "author": "FreePats project",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "flac",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/ChromaticPercussion/glass.html",
+      "hosted_url": "https://sf.midicn.com/files/glasses-of-water-c86204d2.sf2",
+      "download_url": "https://freepats.zenvoid.org/ChromaticPercussion/Glass/Glass-SF2-20191227.7z",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-chromaticpercussion-hang-hang-tuned-in-d-minor",
+      "name": "Hang tuned in D minor",
+      "author": "FreePats project",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "flac",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/ChromaticPercussion/hang.html",
+      "hosted_url": "https://sf.midicn.com/files/hang-tuned-in-d-minor-6148308e.sf2",
+      "download_url": "https://github.com/freepats/hang-D-minor/releases/download/2022-03-30/Hang-D-minor-SF2-20220330.7z",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-ethnic-jaw-harp-jaw-harp",
+      "name": "Jaw Harp",
+      "author": "FreePats project",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "h2",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/Ethnic/jaw-harp.html",
+      "hosted_url": "https://sf.midicn.com/files/jaw-harp-d1b45d2f.sf2",
+      "download_url": "https://freepats.zenvoid.org/Ethnic/JawHarp/JawHarp-SF2-20200606.tar.bz2",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-ethnic-kalimba-kalimba",
+      "name": "Kalimba",
+      "author": "FreePats project",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/Ethnic/kalimba.html",
+      "hosted_url": "https://sf.midicn.com/files/kalimba-8232588e.sf2",
+      "download_url": "https://freepats.zenvoid.org/Ethnic/Kalimba/Kalimba-SF2-20190723.tar.xz",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-ethnic-bagpipe-bagpipe",
+      "name": "Bagpipe",
+      "author": "FreePats project",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "flac",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/Ethnic/bagpipe.html",
+      "hosted_url": "https://sf.midicn.com/files/bagpipe-6948bad4.sf2",
+      "download_url": "https://github.com/freepats/bagpipe/releases/download/2026-08-06/Bagpipe-small-SF2-20260806.7z",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-guitarfamily-ukulele-ukulele",
+      "name": "Ukulele",
+      "author": "FreePats project",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "flac",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/GuitarFamily/ukulele.html",
+      "hosted_url": "https://sf.midicn.com/files/ukulele-7dea9ce3.sf2",
+      "download_url": "https://github.com/freepats/ukulele1/releases/download/2026-08-11/Ukulele-SF2-20260811.7z",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-electricguitar-clean-electric-bass-bass-guitar-yr",
+      "name": "Bass Guitar YR",
+      "author": "Andrea Biasior",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "flac",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/ElectricGuitar/clean-electric-bass.html",
+      "hosted_url": "https://sf.midicn.com/files/bass-guitar-yr-b16f6666.sf2",
+      "download_url": "https://github.com/freepats/electric-bass-YR/releases/download/2019-09-30/PickedBassYR-SF2-20190930.7z",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-electricguitar-clean-electric-guitar-fsbs-electric-guitar-clean-2-jazz",
+      "name": "FSBS Electric Guitar Clean #2 (Jazz)",
+      "author": "FreePats project",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "flac",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/ElectricGuitar/clean-electric-guitar.html",
+      "hosted_url": "https://sf.midicn.com/files/fsbs-electric-guitar-clean-2-jazz-1baca0eb.sf2",
+      "download_url": "https://github.com/freepats/electric-guitar-FSBS-jazz/releases/download/2026-08-07/EGuitarFSBS-jazz-bridge-small-SF2-20260807.7z",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-electricguitar-clean-electric-guitar-fsbs-electric-guitar-clean-1",
+      "name": "FSBS Electric Guitar Clean #1",
+      "author": "FreePats project",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "flac",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/ElectricGuitar/clean-electric-guitar.html",
+      "hosted_url": "https://sf.midicn.com/files/fsbs-electric-guitar-clean-1-a58803ac.sf2",
+      "download_url": "https://github.com/freepats/electric-guitar-FSBS-clean/releases/download/2026-08-07/EGuitarFSBS-clean-bridge-small-SF2-20260807.7z",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-guitar-acoustic-guitar-spanish-classical-guitar",
+      "name": "Spanish classical guitar",
+      "author": "FreePats project",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "flac",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/Guitar/acoustic-guitar.html",
+      "hosted_url": "https://sf.midicn.com/files/spanish-classical-guitar-0d4c08ea.sf2",
+      "download_url": "https://freepats.zenvoid.org/Guitar/SpanishClassicalGuitar/SpanishClassicalGuitar-SF2-20190618.7z",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-wind-ocarina-ocarina",
+      "name": "Ocarina",
+      "author": "FreePats project",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "flac",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/Wind/ocarina.html",
+      "hosted_url": "https://sf.midicn.com/files/ocarina-e92c42a6.sf2",
+      "download_url": "https://github.com/freepats/ocarina1/releases/download/2024-10-02/Ocarina-SF2-20241002.7z",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-orchestralstrings-harp-concert-harp",
+      "name": "Concert Harp",
+      "author": "Versilian Studios LLC",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "flac",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/OrchestralStrings/harp.html",
+      "hosted_url": "https://sf.midicn.com/files/concert-harp-1796607b.sf2",
+      "download_url": "https://freepats.zenvoid.org/OrchestralStrings/ConcertHarp/ConcertHarp-small-SF2-20200702.tar.xz",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-reed-saxophone-tenor-saxophone",
+      "name": "Tenor Saxophone",
+      "author": "Versilian Studios LLC",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "flac",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/Reed/saxophone.html",
+      "hosted_url": "https://sf.midicn.com/files/tenor-saxophone-d7b9a7ef.sf2",
+      "download_url": "https://freepats.zenvoid.org/Reed/TenorSaxophone/TenorSaxophone-small-SF2-20200717.tar.bz2",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-reed-clarinet-clarinet",
+      "name": "Clarinet",
+      "author": "FreePats project",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/Reed/clarinet.html",
+      "hosted_url": "https://sf.midicn.com/files/clarinet-b5324e76.sf2",
+      "download_url": "https://freepats.zenvoid.org/Reed/Clarinet1/Clarinet-SF2-20190818.tar.xz",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-wind-recorder-wooden-recorder",
+      "name": "Wooden Recorder",
+      "author": "Eugene Vlaskin",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "flac",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/Wind/recorder.html",
+      "hosted_url": "https://sf.midicn.com/files/wooden-recorder-fb89e90e.sf2",
+      "download_url": "https://freepats.zenvoid.org/Wind/Recorder1/Recorder-SF2-20201205.7z",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-organ-electric-organ-drawbar-organ-emulation",
+      "name": "Drawbar organ emulation",
+      "author": "Roberto",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/Organ/electric-organ.html",
+      "hosted_url": "https://sf.midicn.com/files/drawbar-organ-emulation-200b7d76.sf2",
+      "download_url": "https://freepats.zenvoid.org/Organ/DrawbarOrganEmulation/DrawbarOrganEmulation-SF2-20190712.tar.xz",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-organ-electric-organ-percussive-organ-emulation",
+      "name": "Percussive organ emulation",
+      "author": "FreePats project",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/Organ/electric-organ.html",
+      "hosted_url": "https://sf.midicn.com/files/percussive-organ-emulation-468bd7a2.sf2",
+      "download_url": "https://freepats.zenvoid.org/Organ/PercussiveOrganEmulation/PercussiveOrganEmulation-SF2-20190715.tar.xz",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-organ-electric-organ-rock-organ-emulation",
+      "name": "Rock organ emulation",
+      "author": "FreePats project",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/Organ/electric-organ.html",
+      "hosted_url": "https://sf.midicn.com/files/rock-organ-emulation-994f7982.sf2",
+      "download_url": "https://freepats.zenvoid.org/Organ/RockOrganEmulation/RockOrganEmulation-SF2-20190715.tar.xz",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-organ-pipe-organ-church-organ-emulation",
+      "name": "Church Organ Emulation",
+      "author": "Fons Adriaensen",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/Organ/pipe-organ.html",
+      "hosted_url": "https://sf.midicn.com/files/church-organ-emulation-15b8d2ba.sf2",
+      "download_url": "https://freepats.zenvoid.org/Organ/ChurchOrganEmulation/ChurchOrganEmulation-SF2-20190924.tar.xz",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-electricpiano-synthesized-piano-fm-synthesized-piano-2",
+      "name": "FM Synthesized Piano #2",
+      "author": "FreePats project",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "flac",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/ElectricPiano/synthesized-piano.html",
+      "hosted_url": "https://sf.midicn.com/files/fm-synthesized-piano-2-ef07538b.sf2",
+      "download_url": "https://github.com/freepats/fm-piano2/releases/download/2016-11-12/FM-Piano2-SF2-20161112.7z",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-piano-acoustic-grand-piano-upright-piano-kw",
+      "name": "Upright Piano KW",
+      "author": "Gonzalo",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "flac",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html",
+      "hosted_url": "https://sf.midicn.com/files/upright-piano-kw-cf2a98eb.sf2",
+      "download_url": "https://freepats.zenvoid.org/Piano/UprightPianoKW/UprightPianoKW-small-SF2-20190703.7z",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-piano-honky-tonk-piano-old-piano-fb",
+      "name": "Old Piano FB",
+      "author": "FreePats project",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "flac",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/Piano/honky-tonk-piano.html",
+      "hosted_url": "https://sf.midicn.com/files/old-piano-fb-d67fb5ba.sf2",
+      "download_url": "https://github.com/freepats/old-piano-FB/releases/download/2020-04-01/PianoFB-small-SF2-20200401.7z",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-electricpiano-synthesized-piano-fm-synthesized-piano-1",
+      "name": "FM Synthesized Piano #1",
+      "author": "FreePats project",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "flac",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/ElectricPiano/synthesized-piano.html",
+      "hosted_url": "https://sf.midicn.com/files/fm-synthesized-piano-1-5bbf457f.sf2",
+      "download_url": "https://github.com/freepats/fm-piano1/releases/download/2019-09-16/FM-Piano1-SF2-20190916.7z",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-synthesizer-synth-bass-synth-bass-2",
+      "name": "Synth Bass #2",
+      "author": "FreePats project",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "flac",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/Synthesizer/synth-bass.html",
+      "hosted_url": "https://sf.midicn.com/files/synth-bass-2-4a6266c0.sf2",
+      "download_url": "https://github.com/freepats/synth-bass-2/releases/download/2021-04-05/SynthBass2-SF2-20210405.7z",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-synthesizer-synth-bass-lately-bass",
+      "name": "Lately Bass",
+      "author": "FreePats project",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "flac",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/Synthesizer/synth-bass.html",
+      "hosted_url": "https://sf.midicn.com/files/lately-bass-466897ab.sf2",
+      "download_url": "https://github.com/freepats/lately-bass/releases/download/2024-04-09/LatelyBass-SF2-20240409.7z",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-synthesizer-synth-bass-synth-bass-1",
+      "name": "Synth Bass #1",
+      "author": "FreePats project",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "flac",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/Synthesizer/synth-bass.html",
+      "hosted_url": "https://sf.midicn.com/files/synth-bass-1-a7b71055.sf2",
+      "download_url": "https://github.com/freepats/synth-bass-1/releases/download/2019-07-23/SynthBass1-SF2-20190723.7z",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-synthesizer-synth-brass-synth-brass-2",
+      "name": "Synth Brass #2",
+      "author": "FreePats project",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "flac",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/Synthesizer/synth-brass.html",
+      "hosted_url": "https://sf.midicn.com/files/synth-brass-2-b2a1ee46.sf2",
+      "download_url": "https://github.com/freepats/synth-brass-2/releases/download/2024-06-10/SynthBrass2-SF2-20240610.7z",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-synthesizer-synth-strings-synth-strings-1",
+      "name": "Synth Strings #1",
+      "author": "FreePats project",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "flac",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/Synthesizer/synth-strings.html",
+      "hosted_url": "https://sf.midicn.com/files/synth-strings-1-7df5074a.sf2",
+      "download_url": "https://github.com/freepats/synth-strings-1/releases/download/2020-05-28/SynthStrings1-SF2-20200528.7z",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-synthesizer-synth-effects-synth-crystal",
+      "name": "Synth Crystal",
+      "author": "FreePats project",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "flac",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/Synthesizer/synth-effects.html",
+      "hosted_url": "https://sf.midicn.com/files/synth-crystal-62d0c60a.sf2",
+      "download_url": "https://github.com/freepats/synth-crystal/releases/download/2019-08-12/SynthCrystal-SF2-20190812.7z",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-synthesizer-synth-brass-synth-brass-1",
+      "name": "Synth Brass #1",
+      "author": "FreePats project",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "flac",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/Synthesizer/synth-brass.html",
+      "hosted_url": "https://sf.midicn.com/files/synth-brass-1-e75df5c5.sf2",
+      "download_url": "https://github.com/freepats/synth-brass-1/releases/download/2021-04-26/SynthBrass1-SF2-20210426.7z",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-synthesizer-synth-lead-synth-bass-lead",
+      "name": "Synth Bass & Lead",
+      "author": "FreePats project",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "flac",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/Synthesizer/synth-lead.html",
+      "hosted_url": "https://sf.midicn.com/files/synth-bass-lead-a7936ffd.sf2",
+      "download_url": "https://github.com/freepats/synth-bass-lead/releases/download/2020-05-22/SynthBassLead-SF2-20200522.7z",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-synthesizer-synth-pad-sweep-pad",
+      "name": "Sweep Pad",
+      "author": "FreePats project",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "flac",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/Synthesizer/synth-pad.html",
+      "hosted_url": "https://sf.midicn.com/files/sweep-pad-5a09a1d8.sf2",
+      "download_url": "https://github.com/freepats/sweep-pad/releases/download/2019-08-13/SweepPad-SF2-20190813.7z",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-synthesizer-synth-pad-new-age",
+      "name": "New Age",
+      "author": "FreePats project",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "flac",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/Synthesizer/synth-pad.html",
+      "hosted_url": "https://sf.midicn.com/files/new-age-39a85b39.sf2",
+      "download_url": "https://github.com/freepats/new-age/releases/download/2019-07-30/NewAge-SF2-20190730.7z",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-synthesizer-synth-strings-synth-strings-2",
+      "name": "Synth Strings #2",
+      "author": "FreePats project",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "flac",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/Synthesizer/synth-strings.html",
+      "hosted_url": "https://sf.midicn.com/files/synth-strings-2-31dcd7a7.sf2",
+      "download_url": "https://github.com/freepats/synth-strings-2/releases/download/2020-05-28/SynthStrings2-SF2-20200528.7z",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-synthesizer-synth-lead-synth-lead-calliope",
+      "name": "Synth Lead Calliope",
+      "author": "FreePats project",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "flac",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/Synthesizer/synth-lead.html",
+      "hosted_url": "https://sf.midicn.com/files/synth-lead-calliope-dd30f0ac.sf2",
+      "download_url": "https://github.com/freepats/synth-calliope/releases/download/2020-05-12/SynthCalliope-SF2-20200512.7z",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-synthesizer-synth-lead-synth-lead-square",
+      "name": "Synth Lead Square",
+      "author": "FreePats project",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "flac",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/Synthesizer/synth-lead.html",
+      "hosted_url": "https://sf.midicn.com/files/synth-lead-square-472a3480.sf2",
+      "download_url": "https://github.com/freepats/synth-square/releases/download/2020-05-12/SynthSquare-SF2-20200512.7z",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-synthesizer-synth-lead-synth-fifths",
+      "name": "Synth Fifths",
+      "author": "FreePats project",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "flac",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/Synthesizer/synth-lead.html",
+      "hosted_url": "https://sf.midicn.com/files/synth-fifths-470c39bf.sf2",
+      "download_url": "https://github.com/freepats/synth-fifths/releases/download/2020-05-19/SynthFifths-SF2-20200519.7z",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-synthesizer-synth-pad-synth-pad-choir",
+      "name": "Synth Pad Choir",
+      "author": "FreePats project",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "flac",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/Synthesizer/synth-pad.html",
+      "hosted_url": "https://sf.midicn.com/files/synth-pad-choir-8688e074.sf2",
+      "download_url": "https://github.com/freepats/synth-pad-choir/releases/download/2020-05-16/SynthPadChoir-SF2-20200516.7z",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-synthesizer-synth-effects-synth-soundtrack",
+      "name": "Synth Soundtrack",
+      "author": "FreePats project",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "flac",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/Synthesizer/synth-effects.html",
+      "hosted_url": "https://sf.midicn.com/files/synth-soundtrack-8e99bdb9.sf2",
+      "download_url": "https://github.com/freepats/synth-soundtrack/releases/download/20200521/SynthSoundtrack-SF2-20200521.7z",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-synthesizer-synth-effects-synth-goblins",
+      "name": "Synth Goblins",
+      "author": "FreePats project",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "flac",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/Synthesizer/synth-effects.html",
+      "hosted_url": "https://sf.midicn.com/files/synth-goblins-434d4680.sf2",
+      "download_url": "https://github.com/freepats/synth-goblins/releases/download/2020-06-12/SynthGoblins-SF2-20200612.7z",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-synthesizer-synth-pad-synth-pad-bowed",
+      "name": "Synth Pad Bowed",
+      "author": "FreePats project",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "flac",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/Synthesizer/synth-pad.html",
+      "hosted_url": "https://sf.midicn.com/files/synth-pad-bowed-d20b2c26.sf2",
+      "download_url": "https://github.com/freepats/synth-pad-bowed/releases/download/2019-07-19/SynthPadBowed-SF2-20190719.7z",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "fp-synthesizer-synth-effects-synth-sci-fi",
+      "name": "Synth Sci-Fi",
+      "author": "FreePats project",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "flac",
+      "hosted": true,
+      "source_url": "https://freepats.zenvoid.org/Synthesizer/synth-effects.html",
+      "hosted_url": "https://sf.midicn.com/files/synth-sci-fi-2c4bfbb6.sf2",
+      "download_url": "https://github.com/freepats/synth-scifi/releases/download/2020-05-17/SynthSciFi-SF2-20200517.7z",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "hosted-file-ready",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "sfz-sm_drums",
+      "name": "SM Drums",
+      "author": "Scott McLean, Tod Stillwell, Suleiman Ali",
+      "license": "公有领域",
+      "tier": "F1",
+      "format": "wav",
+      "hosted": false,
+      "source_url": "https://sfzinstruments.github.io/drums/sm_drums/",
+      "hosted_url": null,
+      "download_url": "https://drive.google.com/file/d/1DHs_jQyNGfls6j3mvyO9F8DpK8vkySLa/view?usp=sharing",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-6478",
+      "name": "jd_rockkit1.sf2",
+      "author": "no idea",
+      "license": "WTFPL（等同公有领域）",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://musical-artifacts.com/artifacts/6478",
+      "hosted_url": null,
+      "download_url": "https://musical-artifacts.com/artifacts/6478/jd_rockkit1.zip",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ia-zappakit-sf2",
+      "name": "Zappa Kit.sf2",
+      "author": "rabid47",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://archive.org/details/ZappaKit.sf2",
+      "hosted_url": null,
+      "download_url": "https://archive.org/download/ZappaKit.sf2/ZappaKit.sf2",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "sfz-gogodze-phu-vol-ii",
+      "name": "Gogodze Phu Vol II",
+      "author": "Karoryfer Samples",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "wav",
+      "hosted": false,
+      "source_url": "https://sfzinstruments.github.io/drums",
+      "hosted_url": null,
+      "download_url": "https://github.com/sfzinstruments/karoryfer.gogodze-phu-vol-ii/releases/download/v1.001/Karoryfer_Gogodze_Phu_vol_II.v1.001.zip",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "sfz-drum_machines",
+      "name": "Frankensnare",
+      "author": "Karoryfer Samples",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "wav",
+      "hosted": false,
+      "source_url": "https://sfzinstruments.github.io/drums",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "sfz-swirly-drums",
+      "name": "Swirly Drums",
+      "author": "Karoryfer Samples",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "wav",
+      "hosted": false,
+      "source_url": "https://sfzinstruments.github.io/drums",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "sfz-unruly-drums",
+      "name": "Unruly Drums",
+      "author": "Karoryfer Samples",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "wav",
+      "hosted": false,
+      "source_url": "https://sfzinstruments.github.io/drums",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "sfz-big-rusty-drums",
+      "name": "Big Rusty Drums",
+      "author": "Karoryfer Samples",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "wav",
+      "hosted": false,
+      "source_url": "https://sfzinstruments.github.io/drums",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-417",
+      "name": "vibraphone-sustain-ff-sf2",
+      "author": "isis999",
+      "license": "WTFPL（等同公有领域）",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://musical-artifacts.com/artifacts/417",
+      "hosted_url": null,
+      "download_url": "https://musical-artifacts.com/artifacts/417/vibraphone-sustain-ff.sf2",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-416",
+      "name": "marimba-deadstroke-ff-sf2",
+      "author": "isis999",
+      "license": "WTFPL（等同公有领域）",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://musical-artifacts.com/artifacts/416",
+      "hosted_url": null,
+      "download_url": "https://musical-artifacts.com/artifacts/416/marimba-deadstroke.sf2",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-364",
+      "name": "Industromatic v1.0 Soundfont",
+      "author": "Erik Hermansen",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://musical-artifacts.com/artifacts/364",
+      "hosted_url": null,
+      "download_url": "https://musical-artifacts.com/artifacts/364/industromatic.sf2",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-374",
+      "name": "Shaun's Drum Loops 1 Soundfont",
+      "author": "Shaun Hunt",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://musical-artifacts.com/artifacts/374",
+      "hosted_url": null,
+      "download_url": "https://www.musical-artifacts.com/artifacts/374/shauns_drum_loops_1.sf2",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-889",
+      "name": "Custom Drums by JJ MH v2",
+      "author": "JJ MH",
+      "license": "WTFPL（等同公有领域）",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://musical-artifacts.com/artifacts/889",
+      "hosted_url": null,
+      "download_url": "https://musical-artifacts.com/artifacts/889/Custom_Drums_by_JJ_MH_v2.sf2",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-363",
+      "name": "Basement Noise v1.0 Soundfont",
+      "author": "Erik Hermansen",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://musical-artifacts.com/artifacts/363",
+      "hosted_url": null,
+      "download_url": "https://musical-artifacts.com/artifacts/363/basementnoise1.sf2",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-367",
+      "name": "Shaun's Drum Loops 4 Soundfont",
+      "author": "Shaun Hunt",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://musical-artifacts.com/artifacts/367",
+      "hosted_url": null,
+      "download_url": "https://musical-artifacts.com/artifacts/367/shauns_drum_loops_4.sf2",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-366",
+      "name": "Shaun's Drum Loops 3 Soundfont",
+      "author": "Shaun Hunt",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://musical-artifacts.com/artifacts/366",
+      "hosted_url": null,
+      "download_url": "https://musical-artifacts.com/artifacts/366/shauns_drum_loops_3.sf2",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "ma-365",
+      "name": "Shaun's Drum Loops 2 Soundfont",
+      "author": "Shaun Hunt",
+      "license": "公有领域（站点标注）",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://musical-artifacts.com/artifacts/365",
+      "hosted_url": null,
+      "download_url": "https://musical-artifacts.com/artifacts/365/shauns_drum_loops_2.sf2",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-553-musicbox",
+      "name": "MusicBox",
+      "author": "",
+      "license": "公有领域",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/melodic-percussion/553-musicbox",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-689-cinematic-drum-set",
+      "name": "Cinematic Drum Set",
+      "author": "",
+      "license": "公有领域",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/unpitched-percussion/689-cinematic-drum-set",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-846-bread-bread-s-drum-kit-v1-03-1",
+      "name": "Bread Bread&#039;s Drum Kit (v1.03.1)",
+      "author": "",
+      "license": "公有领域",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/unpitched-percussion/846-bread-bread-s-drum-kit-v1-03-1",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-386-linn-drum-lm-2",
+      "name": "Linn Drum LM-2",
+      "author": "?",
+      "license": "公有领域",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/unpitched-percussion/386-linn-drum-lm-2",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-180-various-percussions",
+      "name": "Various percussions",
+      "author": "Fox-Gieg / Bailey / Dollee",
+      "license": "公有领域",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/unpitched-percussion/180-various-percussions",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-735-steel-tongue-soundfont",
+      "name": "Steel tongue soundfont",
+      "author": "",
+      "license": "公有领域",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/melodic-percussion/735-steel-tongue-soundfont",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-317-timpani-roll-hit",
+      "name": "Timpani Roll &amp; Hit",
+      "author": "?",
+      "license": "公有领域",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/unpitched-percussion/317-timpani-roll-hit",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-387-oberheim-dmx",
+      "name": "Oberheim DMX",
+      "author": "?",
+      "license": "公有领域",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/unpitched-percussion/387-oberheim-dmx",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-529-finger-snaps",
+      "name": "Finger Snaps",
+      "author": "",
+      "license": "公有领域",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/unpitched-percussion/529-finger-snaps",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-179-4-op-fm-drums",
+      "name": "4-Op FM Drums",
+      "author": "Ian Wilson",
+      "license": "公有领域",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/unpitched-percussion/179-4-op-fm-drums",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-266-014-florestan-tubular-bells-and-glide",
+      "name": "014 Florestan Tubular Bells and glide",
+      "author": "Nando Florestan",
+      "license": "公有领域",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/melodic-percussion/266-014-florestan-tubular-bells-and-glide",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-949-cajon-ka-hone",
+      "name": "Cajón (Ka-hone)",
+      "author": "",
+      "license": "公有领域",
+      "tier": "F1",
+      "format": "drm",
+      "hosted": false,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/unpitched-percussion/949-cajon-ka-hone",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-664-orchestral-bass-drum",
+      "name": "Orchestral Bass Drum",
+      "author": "",
+      "license": "公有领域",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/unpitched-percussion/664-orchestral-bass-drum",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-471-decrescendo-guiro",
+      "name": "&#039;Decrescendo&#039; Guiro",
+      "author": "",
+      "license": "公有领域",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/unpitched-percussion/471-decrescendo-guiro",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-624-bowed-metal",
+      "name": "Bowed Metal",
+      "author": "",
+      "license": "公有领域",
+      "tier": "F1",
+      "format": "zip",
+      "hosted": false,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/melodic-percussion/624-bowed-metal",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-338-yuca-kit",
+      "name": "Yuca kit",
+      "author": "?",
+      "license": "公有领域",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/unpitched-percussion/338-yuca-kit",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-177-various-hits",
+      "name": "Various hits",
+      "author": "Fox-Gieg",
+      "license": "公有领域",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/unpitched-percussion/177-various-hits",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-599-thundersheet",
+      "name": "Thundersheet",
+      "author": "",
+      "license": "公有领域",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/unpitched-percussion/599-thundersheet",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-560-metronom",
+      "name": "Metronom",
+      "author": "",
+      "license": "公有领域",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/unpitched-percussion/560-metronom",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-618-anvilwhip",
+      "name": "AnvilWhip",
+      "author": "",
+      "license": "公有领域",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/unpitched-percussion/618-anvilwhip",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-966-roland-cr-kit",
+      "name": "Roland CR Kit",
+      "author": "",
+      "license": "公有领域",
+      "tier": "F1",
+      "format": "mp3",
+      "hosted": false,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/melodic-percussion/966-roland-cr-kit",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-832-sony-drp-2-digital-drum-pad",
+      "name": "Sony DRP-2 Digital Drum Pad",
+      "author": "",
+      "license": "公有领域",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/unpitched-percussion/832-sony-drp-2-digital-drum-pad",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-534-heatsink",
+      "name": "Heatsink",
+      "author": "",
+      "license": "公有领域",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/melodic-percussion/534-heatsink",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-711-punchy-bassdrums",
+      "name": "Punchy bassdrums",
+      "author": "",
+      "license": "公有领域",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/unpitched-percussion/711-punchy-bassdrums",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-878-boss-dr-55",
+      "name": "BOSS DR-55",
+      "author": "",
+      "license": "公有领域",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/unpitched-percussion/878-boss-dr-55",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-709-simmons-sds7",
+      "name": "Simmons_SDS7",
+      "author": "",
+      "license": "公有领域",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/unpitched-percussion/709-simmons-sds7",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-1615-basic-drumset",
+      "name": "Basic drumset",
+      "author": "",
+      "license": "公有领域",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/unpitched-percussion/1615-basic-drumset",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-1955-metaldrums",
+      "name": "MetalDrums",
+      "author": "",
+      "license": "公有领域",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/unpitched-percussion/1955-metaldrums",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-900-drum",
+      "name": "Drum",
+      "author": "",
+      "license": "公有领域",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/melodic-percussion/900-drum",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-827-zil-bel",
+      "name": "Zil-Bel",
+      "author": "",
+      "license": "公有领域",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/unpitched-percussion/827-zil-bel",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-933-bottle-bell",
+      "name": "Bottle Bell",
+      "author": "",
+      "license": "公有领域",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/melodic-percussion/933-bottle-bell",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-1162-drums-by-minii",
+      "name": "Drums by Minii",
+      "author": "",
+      "license": "公有领域",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/unpitched-percussion/1162-drums-by-minii",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-766-acces-virus-b",
+      "name": "Acces Virus B",
+      "author": "",
+      "license": "公有领域",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/unpitched-percussion/766-acces-virus-b",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-761-acetone-rhythm-ace",
+      "name": "Acetone Rhythm ACE",
+      "author": "",
+      "license": "公有领域",
+      "tier": "F1",
+      "format": "sf2",
+      "hosted": false,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/unpitched-percussion/761-acetone-rhythm-ace",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "pp-2013-found-sounds-by-midjstudios",
+      "name": "Found Sounds by MidJStudios",
+      "author": "",
+      "license": "公有领域",
+      "tier": "F1",
+      "format": "md",
+      "hosted": false,
+      "source_url": "https://www.polyphone-soundfonts.com/en/soundfonts/unpitched-percussion/2013-found-sounds-by-midjstudios",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    },
+    {
+      "id": "sfz-gogodze-phu-vol-i",
+      "name": "Gogodze Phu Vol I",
+      "author": "Karoryfer Samples",
+      "license": "CC0",
+      "tier": "F1",
+      "format": "wav",
+      "hosted": false,
+      "source_url": "https://sfzinstruments.github.io/percussion",
+      "hosted_url": null,
+      "download_url": "",
+      "demo_spec": {
+        "duration_sec": 12,
+        "melody": "C4-E4-G4-C5-C5-G4-E4-C4",
+        "tempo_bpm": 96,
+        "note": "统一测试旋律；在本地用兼容的 SoundFont 合成器渲染后即可试听。"
+      },
+      "status": "candidate-needs-local-render",
+      "last_checked": "2026-12-31"
+    }
+  ]
+}
