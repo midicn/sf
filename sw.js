@@ -1,5 +1,5 @@
-var VER = 'midicn-1.8.6-07608e2a906d';
-var PRECACHE = ["/", "/404.html", "/assets/ui/base.0b7583cceb82.css", "/assets/ui/runtime.b384cd3703e2.js"];
+var VER = 'midicn-1.8.6-b8a08b07fadd';
+var PRECACHE = ["/", "/404.html", "/assets/ui/base.04373b739232.css", "/assets/ui/runtime.b384cd3703e2.js"];
 /* midicn shared offline worker. Generated constants are prepended by install_core. */
 var PAGE_CACHE = VER + '-pages';
 var PAGE_LIMIT = 80;
